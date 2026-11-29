@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" role="img" aria-labelledby="mat-title mat-desc">
+  <title id="mat-title">Row Echelon Reduction and Rank Extraction Pipeline</title>
+  <desc id="mat-desc">Visual transformation of a 3x3 matrix through elementary row operations to Row Echelon Form and Reduced Row Echelon Form, revealing Rank = 2.</desc>
+  <rect width="760" height="280" rx="8" fill="#fafbfd" stroke="#d8dde6" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="700" fill="#212121">Elementary Row Operations → Echelon Form &amp; Rank</text>
+
+  <!-- Box 1: Original Matrix -->
+  <rect x="24" y="58" width="185" height="165" rx="8" fill="#ffffff" stroke="#d8dde6"/>
+  <text x="116" y="82" font-family="Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#60637a" text-anchor="middle">Original Matrix A</text>
+  <path d="M 64 102 L 56 102 L 56 196 L 64 196" fill="none" stroke="#212121" stroke-width="2"/>
+  <path d="M 168 102 L 176 102 L 176 196 L 168 196" fill="none" stroke="#212121" stroke-width="2"/>
+  <g font-family="Courier New, monospace" font-size="16" font-weight="700" fill="#212121" text-anchor="middle">
+    <text x="82" y="124">1</text><text x="116" y="124">2</text><text x="150" y="124">3</text>
+    <text x="82" y="154">2</text><text x="116" y="154">4</text><text x="150" y="154">7</text>
+    <text x="82" y="184">3</text><text x="116" y="184">6</text><text x="150" y="184">10</text>
+  </g>
+  <text x="116" y="214" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#5f6368" text-anchor="middle">Order 3 × 3</text>
+
+  <!-- Arrow 1 -->
+  <text x="239" y="132" font-family="Open Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#1a7a70" text-anchor="middle">R₂−2R₁</text>
+  <text x="239" y="147" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700" fill="#858cb8" text-anchor="middle">→</text>
+  <text x="239" y="164" font-family="Open Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#1a7a70" text-anchor="middle">R₃−3R₁, R₃−R₂</text>
+
+  <!-- Box 2: REF -->
+  <rect x="272" y="58" width="185" height="165" rx="8" fill="#ffffff" stroke="#858cb8" stroke-width="1.5"/>
+  <text x="364" y="82" font-family="Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#50567d" text-anchor="middle">Row Echelon (REF)</text>
+  <path d="M 312 102 L 304 102 L 304 196 L 312 196" fill="none" stroke="#212121" stroke-width="2"/>
+  <path d="M 416 102 L 424 102 L 424 196 L 416 196" fill="none" stroke="#212121" stroke-width="2"/>
+  <rect x="318" y="108" width="24" height="22" rx="4" fill="#eef1f6"/>
+  <rect x="386" y="138" width="24" height="22" rx="4" fill="#eef1f6"/>
+  <g font-family="Courier New, monospace" font-size="16" font-weight="700" fill="#212121" text-anchor="middle">
+    <text x="330" y="124" fill="#50567d">1</text><text x="364" y="124">2</text><text x="398" y="124">3</text>
+    <text x="330" y="154">0</text><text x="364" y="154">0</text><text x="398" y="154" fill="#50567d">1</text>
+    <text x="330" y="184" fill="#888">0</text><text x="364" y="184" fill="#888">0</text><text x="398" y="184" fill="#888">0</text>
+  </g>
+  <text x="364" y="214" font-family="Open Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#50567d" text-anchor="middle">2 non-zero rows ⇒ ρ(A) = 2</text>
+
+  <!-- Arrow 2 -->
+  <text x="490" y="132" font-family="Open Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#1a7a70" text-anchor="middle">R₁−3R₂</text>
+  <text x="490" y="147" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700" fill="#1a7a70" text-anchor="middle">→</text>
+
+  <!-- Box 3: RREF -->
+  <rect x="524" y="58" width="212" height="165" rx="8" fill="#ffffff" stroke="#1a7a70" stroke-width="1.5"/>
+  <text x="630" y="82" font-family="Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1a7a70" text-anchor="middle">Reduced REF (RREF)</text>
+  <path d="M 578 102 L 570 102 L 570 196 L 578 196" fill="none" stroke="#212121" stroke-width="2"/>
+  <path d="M 682 102 L 690 102 L 690 196 L 682 196" fill="none" stroke="#212121" stroke-width="2"/>
+  <rect x="584" y="108" width="24" height="22" rx="4" fill="#e6f5f3"/>
+  <rect x="652" y="138" width="24" height="22" rx="4" fill="#e6f5f3"/>
+  <g font-family="Courier New, monospace" font-size="16" font-weight="700" fill="#212121" text-anchor="middle">
+    <text x="596" y="124" fill="#1a7a70">1</text><text x="630" y="124">2</text><text x="664" y="124">0</text>
+    <text x="596" y="154">0</text><text x="630" y="154">0</text><text x="664" y="154" fill="#1a7a70">1</text>
+    <text x="596" y="184" fill="#888">0</text><text x="630" y="184" fill="#888">0</text><text x="664" y="184" fill="#888">0</text>
+  </g>
+  <text x="630" y="214" font-family="Open Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1a7a70" text-anchor="middle">Pivots: col 0 &amp; 2 (Rank = 2)</text>
+
+  <text x="380" y="256" font-family="Open Sans, Arial, sans-serif" font-size="12.5" fill="#212121" text-anchor="middle">Elementary row operations preserve rank and solution set; zero rows sink to the bottom.</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-labelledby="eh-title eh-desc">
+  <title id="eh-title">Euler Graph vs Hamilton Graph Comparison</title>
+  <desc id="eh-desc">Side by side comparison showing an Eulerian circuit covering every edge once versus a Hamiltonian cycle covering every vertex once.</desc>
+  <rect width="760" height="330" rx="8" fill="#ffffff" stroke="#d8dde6" stroke-width="1.5"/>
+
+  <!-- Left Card: Euler Graph (Light Blue) -->
+  <rect x="20" y="20" width="350" height="290" rx="10" fill="#eef4fb" stroke="#b9d0ea" stroke-width="1.5"/>
+  <text x="195" y="48" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e4f8a" text-anchor="middle">Euler Graph (All Edges Once)</text>
+  <text x="195" y="68" font-family="Open Sans, Arial, sans-serif" font-size="12" fill="#3b5b82" text-anchor="middle">Connected + every vertex has EVEN degree</text>
+
+  <!-- Bowtie Eulerian Graph: A(105,120), B(105,220), C(195,170), D(285,120), E(285,220) -->
+  <g stroke="#2a6cb8" stroke-width="3" fill="none">
+    <polygon points="105,120 105,220 195,170"/>
+    <polygon points="285,120 285,220 195,170"/>
+  </g>
+  <g fill="#1e4f8a" stroke="#ffffff" stroke-width="2">
+    <circle cx="105" cy="120" r="12"/>
+    <circle cx="105" cy="220" r="12"/>
+    <circle cx="195" cy="170" r="13"/>
+    <circle cx="285" cy="120" r="12"/>
+    <circle cx="285" cy="220" r="12"/>
+  </g>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="105" y="124">A</text><text x="105" y="224">B</text>
+    <text x="195" y="174">C</text>
+    <text x="285" y="124">D</text><text x="285" y="224">E</text>
+  </g>
+  <text x="195" y="260" font-family="Open Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1e4f8a" text-anchor="middle">deg(C)=4, others=2 (all even)</text>
+  <text x="195" y="280" font-family="Open Sans, Arial, sans-serif" font-size="12" fill="#212121" text-anchor="middle">Euler Circuit: A → B → C → D → E → C → A</text>
+  <text x="195" y="297" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#5f6368" text-anchor="middle">(C is visited twice, every edge once)</text>
+
+  <!-- Right Card: Hamilton Graph (Light Green) -->
+  <rect x="390" y="20" width="350" height="290" rx="10" fill="#edf7f1" stroke="#b3dec4" stroke-width="1.5"/>
+  <text x="565" y="48" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="700" fill="#1b6b45" text-anchor="middle">Hamilton Graph (All Vertices Once)</text>
+  <text x="565" y="68" font-family="Open Sans, Arial, sans-serif" font-size="12" fill="#2e684c" text-anchor="middle">Closed cycle visiting every vertex exactly once</text>
+
+  <!-- K4 minus one or with chord: A(475,115), B(655,115), C(655,225), D(475,225), diagonal A-C dashed unused -->
+  <line x1="475" y1="115" x2="655" y2="225" stroke="#99c2ab" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="655" y1="115" x2="475" y2="225" stroke="#99c2ab" stroke-width="2" stroke-dasharray="5 5"/>
+  <polygon points="475,115 655,115 655,225 475,225" fill="none" stroke="#1b6b45" stroke-width="3.5"/>
+
+  <g fill="#1b6b45" stroke="#ffffff" stroke-width="2">
+    <circle cx="475" cy="115" r="12"/><circle cx="655" cy="115" r="12"/>
+    <circle cx="655" cy="225" r="12"/><circle cx="475" cy="225" r="12"/>
+  </g>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="475" y="119">1</text><text x="655" y="119">2</text>
+    <text x="655" y="229">3</text><text x="475" y="229">4</text>
+  </g>
+  <text x="565" y="260" font-family="Open Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1b6b45" text-anchor="middle">Dirac: deg(v) = 3 ≥ 4/2 = 2</text>
+  <text x="565" y="280" font-family="Open Sans, Arial, sans-serif" font-size="12" fill="#212121" text-anchor="middle">Hamilton Cycle: 1 → 2 → 3 → 4 → 1</text>
+  <text x="565" y="297" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#5f6368" text-anchor="middle">(Dashed diagonals skipped; NOT Eulerian)</text>
+</svg>

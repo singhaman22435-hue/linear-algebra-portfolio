@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-labelledby="rt-title rt-desc">
+  <title id="rt-title">Rooted Binary Tree Structure and Terminology</title>
+  <desc id="rt-desc">Clean diagram of a rooted binary tree with root A, internal vertices B and C, and leaves D, E, and F.</desc>
+  <rect width="720" height="340" rx="8" fill="#fafbfd" stroke="#d8dde6" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#212121">Rooted Binary Tree Anatomy (n = 6 vertices, e = 5 edges)</text>
+
+  <!-- Edges -->
+  <g stroke="#50567d" stroke-width="2.4">
+    <line x1="250" y1="90" x2="150" y2="175"/>
+    <line x1="250" y1="90" x2="350" y2="175"/>
+    <line x1="150" y1="175" x2="90" y2="265"/>
+    <line x1="150" y1="175" x2="210" y2="265"/>
+    <line x1="350" y1="175" x2="410" y2="265"/>
+  </g>
+
+  <!-- Level Guides -->
+  <g font-family="Open Sans, Arial, sans-serif" font-size="11" fill="#6f7498">
+    <text x="26" y="94">Level 0 (Root)</text>
+    <text x="26" y="179">Level 1</text>
+    <text x="26" y="269">Level 2 (Leaves)</text>
+  </g>
+
+  <!-- Nodes -->
+  <circle cx="250" cy="90" r="20" fill="#50567d" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="150" cy="175" r="20" fill="#6f7498" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="350" cy="175" r="20" fill="#6f7498" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="90" cy="265" r="19" fill="#1a7a70" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="210" cy="265" r="19" fill="#1a7a70" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="410" cy="265" r="19" fill="#1a7a70" stroke="#ffffff" stroke-width="2.5"/>
+
+  <g font-family="Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="250" y="95">A</text>
+    <text x="150" y="180">B</text>
+    <text x="350" y="180">C</text>
+    <text x="90" y="270">D</text>
+    <text x="210" y="270">E</text>
+    <text x="410" y="270">F</text>
+  </g>
+
+  <!-- Terminology panel -->
+  <rect x="468" y="66" width="226" height="244" rx="8" fill="#ffffff" stroke="#d8dde6"/>
+  <text x="486" y="94" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#60637a">Tree Properties</text>
+  <line x1="486" y1="104" x2="676" y2="104" stroke="#eaedf0"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="12.5" fill="#212121">
+    <text x="486" y="128"><tspan font-weight="700" fill="#50567d">Root:</tspan> A (no parent)</text>
+    <text x="486" y="154"><tspan font-weight="700" fill="#6f7498">Internal:</tspan> A, B, C</text>
+    <text x="486" y="180"><tspan font-weight="700" fill="#1a7a70">Leaves:</tspan> D, E, F (deg = 1)</text>
+    <text x="486" y="206"><tspan font-weight="700">Siblings:</tspan> (B, C) and (D, E)</text>
+    <text x="486" y="232"><tspan font-weight="700">Height:</tspan> 2 (max level)</text>
+    <text x="486" y="264" font-weight="700" fill="#c46d1f">Key Formula: E = V − 1</text>
+    <text x="486" y="284" font-size="11.5" fill="#5f6368">Here V = 6, so E = 5 edges</text>
+  </g>
+</svg>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TANAZ SANADI — Unit 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Caveat:wght@600;700&family=Lobster&family=Lora:wght@500;700&family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&family=Pacifico&family=Playfair+Display:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sticky-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header" data-banner-tone="dark">
+    <div class="header-bar">
+      <div class="header-inner">
+        <div class="brand-group"><a class="site-logo" href="index.html">TANAZ SANADI</a></div>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            <span>Menu</span>
+          </button>
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Self Introduction</a></li>
+            <li class="nav-item"><a class="nav-link" href="course-introduction.html">Course Introduction</a></li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-current="page" aria-expanded="false" aria-controls="unit1-menu" popovertarget="unit1-menu">
+                <span>Unit 1</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit1-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit1.html" aria-current="page">Unit 1 Overview</a></li>
+                <li><a href="unit1-chapter1.html">Chapter 1: Matrices</a></li>
+                <li><a href="unit1-chapter2.html">Chapter 2: System of Linear Equations</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit2-menu" popovertarget="unit2-menu">
+                <span>Unit 2</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit2-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit2.html">Unit 2 Overview</a></li>
+                <li><a href="unit2-chapter3.html">Chapter 3: Vector Spaces</a></li>
+                <li><a href="unit2-chapter4.html">Chapter 4: Graph Theory</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit3-menu" popovertarget="unit3-menu">
+                <span>Unit 3</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit3-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit3.html">Unit 3 Overview</a></li>
+                <li><a href="unit3-chapter5.html">Chapter 5: Trees &amp; Optimization</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="lab-assessment.html">Lab Assessment</a></li>
+          </ul>
+          <button class="icon-btn search-open-btn" type="button" aria-label="Search portfolio">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.65" y1="16.65" x2="21" y2="21"></line></svg>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-banner" aria-labelledby="page-hero-title">
+      <img class="hero-bg" src="assets/images/banner-math.jpg" alt="" width="1600" height="900" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 id="page-hero-title" class="hero-title hero-title--caveat hero-underline">UNIT : 1</h1>
+        <p class="hero-subtitle">Matrices &amp; System of Linear Equations (17 Theory Hrs + 12 Python Lab Hrs)</p>
+      </div>
+    </section>
+
+    <section class="page-section" aria-labelledby="ch1-summary">
+      <div class="section-container content-flow">
+        <h2 id="ch1-summary" class="h-section h-section--ink">Chapter 1: MATRICES</h2>
+        <p>Introduction to matrices, types of matrices (row, column, square, diagonal, scalar, identity, symmetric, skew-symmetric, triangular), matrix operations, elementary row transformations, row echelon forms (REF &amp; RREF), determinants, rank of a matrix, and matrix inverse.</p>
+        <p><a class="btn-outline" href="unit1-chapter1.html">Open Chapter 1: Matrices &rarr;</a></p>
+      </div>
+    </section>
+
+    <section class="page-section page-section--tinted" aria-labelledby="ch2-summary">
+      <div class="section-container content-flow">
+        <h2 id="ch2-summary" class="h-section h-section--ink">Chapter 2: System of Linear Equations</h2>
+        <p>Consistency of linear systems using the rank test, direct solution methods (Gauss Elimination and Gauss-Jordan), iterative method (Gauss-Seidel with diagonal dominance), eigenvalues and eigenvectors, largest eigenvalue using the Power Method, and Markov chain / engineering applications.</p>
+        <p><a class="btn-outline" href="unit1-chapter2.html">Open Chapter 2: System of Linear Equations &rarr;</a></p>
+      </div>
+    </section>
+
+    <section class="page-section page-section--compact" aria-labelledby="unit1-lab-note">
+      <div class="section-container content-flow">
+        <div class="callout">
+          <div id="unit1-lab-note" class="callout-label">Unit 1 Python Lab Focus (12 Hours)</div>
+          <p>Implementing basic matrix operations, row-reduced echelon form (RREF), matrix rank, Gaussian elimination, Gauss-Seidel iterative solver, eigenvalues/eigenvectors, and the Power Method using <code>numpy</code> and <code>sympy</code>. <a href="lab-assessment.html">View Lab Assessment &rarr;</a></p>
+        </div>
+
+        <div class="pager-row">
+          <a class="btn-outline" href="course-introduction.html">&larr; Previous: Course Introduction</a>
+          <a class="btn-outline" href="unit1-chapter1.html">Next: Chapter 1 — Matrices &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-container">
+      <h2 class="footer-heading">Linear Algebra Course Portfolio &bull; Tanaz Sanadi</h2>
+      <p class="footer-sub">Department of Computer Applications, KLE Technological University, Gokul Campus, Hubballi &bull; Course Code: 25EBCB201 / 25ECIB201</p>
+    </div>
+  </footer>
+
+  <dialog id="search-dialog" class="modal-dialog" closedby="any" aria-labelledby="search-dialog-title">
+    <div class="dialog-head">
+      <h2 id="search-dialog-title" class="dialog-title">Search Linear Algebra Portfolio</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <label class="visually-hidden" for="portfolio-search-input">Search chapters, theorems, or Python lab topics</label>
+      <input id="portfolio-search-input" class="search-input" type="search" placeholder="Search e.g. Rank, Gauss-Seidel, Basis, Euler, Kruskal, Lab...">
+      <ul id="portfolio-search-results" class="search-results"></ul>
+    </div>
+  </dialog>
+
+  <dialog id="lightbox-dialog" class="modal-dialog modal-dialog--wide" closedby="any" aria-labelledby="lightbox-caption">
+    <div class="dialog-head">
+      <h2 id="lightbox-caption" class="dialog-title">Diagram Preview</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
+    </div>
+  </dialog>
+</body>
+</html>

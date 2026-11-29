@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TANAZ SANADI — Chapter 3: Vector Spaces</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Caveat:wght@600;700&family=Lobster&family=Lora:wght@500;700&family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&family=Pacifico&family=Playfair+Display:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sticky-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header" data-banner-tone="light">
+    <div class="header-bar">
+      <div class="header-inner">
+        <div class="brand-group"><a class="site-logo" href="index.html">TANAZ SANADI</a></div>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            <span>Menu</span>
+          </button>
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Self Introduction</a></li>
+            <li class="nav-item"><a class="nav-link" href="course-introduction.html">Course Introduction</a></li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit1-menu" popovertarget="unit1-menu">
+                <span>Unit 1</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit1-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit1.html">Unit 1 Overview</a></li>
+                <li><a href="unit1-chapter1.html">Chapter 1: Matrices</a></li>
+                <li><a href="unit1-chapter2.html">Chapter 2: System of Linear Equations</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-current="page" aria-expanded="false" aria-controls="unit2-menu" popovertarget="unit2-menu">
+                <span>Unit 2</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit2-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit2.html">Unit 2 Overview</a></li>
+                <li><a href="unit2-chapter3.html" aria-current="page">Chapter 3: Vector Spaces</a></li>
+                <li><a href="unit2-chapter4.html">Chapter 4: Graph Theory</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit3-menu" popovertarget="unit3-menu">
+                <span>Unit 3</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit3-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit3.html">Unit 3 Overview</a></li>
+                <li><a href="unit3-chapter5.html">Chapter 5: Trees &amp; Optimization</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="lab-assessment.html">Lab Assessment</a></li>
+          </ul>
+          <button class="icon-btn search-open-btn" type="button" aria-label="Search portfolio">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.65" y1="16.65" x2="21" y2="21"></line></svg>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-banner hero-banner--light" aria-labelledby="page-hero-title">
+      <img class="hero-bg" src="assets/images/banner-light.jpg" alt="" width="1600" height="900" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 id="page-hero-title" class="hero-title hero-title--lobster hero-underline">CHAPTER : 3</h1>
+        <p class="hero-subtitle hero-title--lobster" style="font-size: clamp(1.8rem, 3.6vw, 2.5rem); margin-block-start: 10px;">Vector Spaces (8 Hours &bull; Unit 2)</p>
+      </div>
+    </section>
+
+    <section class="page-section" aria-labelledby="vs-intro">
+      <div class="section-container content-flow">
+        <h2 id="vs-intro" class="h-section h-section--ink">1. Vector Spaces &amp; Subspaces</h2>
+        <p>A <strong>Vector Space</strong> is a non-empty set <em>V</em> equipped with vector addition and scalar multiplication satisfying 10 axioms: closure under addition, commutativity, associativity, existence of a zero vector <strong>0</strong>, additive inverses, closure under scalar multiplication, distributive laws <span class="math-expr">c(u+v) = cu+cv</span> and <span class="math-expr">(c+d)u = cu+du</span>, <span class="math-expr">c(du) = (cd)u</span>, and <span class="math-expr">1u = u</span>.</p>
+        <ul class="square-list">
+          <li><strong>Common Examples:</strong> <span class="math-expr">&#8477;<sup>n</sup></span> (<em>n</em>-tuples of real numbers), <span class="math-expr">M<sub>m&times;n</sub></span> (matrices of order <em>m &times; n</em>), <span class="math-expr">P<sub>n</sub></span> (polynomials of degree &le; <em>n</em>), and the set of all real-valued functions.</li>
+        </ul>
+
+        <div class="callout callout--formula">
+          <div class="callout-label">Subspace 3-Condition Test</div>
+          <p>A subset <span class="math-expr">W &sube; V</span> is a <strong>subspace</strong> if and only if:</p>
+          <ol class="num-list">
+            <li>The zero vector belongs to <em>W</em> (<span class="math-expr"><strong>0</strong> &isin; W</span>).</li>
+            <li>Closed under addition: <span class="math-expr">u, v &isin; W &rArr; u + v &isin; W</span>.</li>
+            <li>Closed under scalar multiplication: <span class="math-expr">u &isin; W, c &isin; &#8477; &rArr; cu &isin; W</span>.</li>
+          </ol>
+        </div>
+
+        <figure class="diagram-figure">
+          <button class="diagram-trigger" type="button" aria-label="Enlarge Vector Addition Parallelogram Diagram">
+            <img src="assets/images/diagram-vector-addition.svg" alt="2D Cartesian vector addition diagram showing a=(2,1), b=(1,3), and resultant a+b=(3,4)" width="760" height="400">
+          </button>
+          <figcaption class="diagram-caption">Figure 3.1: Vector addition and linear combinations in &#8477;&sup2; via the parallelogram rule. (Click to zoom)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="page-section page-section--tinted" aria-labelledby="span-heading">
+      <div class="section-container content-flow">
+        <h2 id="span-heading" class="h-section h-section--ink">2. Linear Combinations &amp; Spanning Sets</h2>
+        <p>A vector <strong>v</strong> is a <strong>linear combination</strong> of <span class="math-expr">v<sub>1</sub>, &hellip;, v<sub>k</sub></span> if <span class="math-expr">v = a<sub>1</sub>v<sub>1</sub> + &hellip; + a<sub>k</sub>v<sub>k</sub></span> for some scalars <span class="math-expr">a<sub>i</sub></span>. The set of all linear combinations, <span class="math-expr">span{v<sub>1</sub>, &hellip;, v<sub>k</sub>}</span>, is always a subspace of <em>V</em>.</p>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 1</span> Quarterly Sales &amp; 3D Vector Linear Combination (Review Q3 &amp; Q4)</div>
+          <p><strong>(a)</strong> Express <span class="math-expr">(7, 8)</span> as a linear combination of <span class="math-expr">v<sub>1</sub> = (2, 1)</span> and <span class="math-expr">v<sub>2</sub> = (1, 3)</span>.</p>
+          <p>Set <span class="math-expr">a(2, 1) + b(1, 3) = (7, 8)</span> &rArr; <span class="math-expr">2a + b = 7</span> and <span class="math-expr">a + 3b = 8</span>. Substituting <span class="math-expr">b = 7 &minus; 2a</span> gives <span class="math-expr">a = 13/5</span>, <span class="math-expr">b = 9/5</span>. Thus <strong><span class="math-expr">(7, 8) = (13/5)v<sub>1</sub> + (9/5)v<sub>2</sub></span></strong>.</p>
+          <hr style="border: 0; border-top: 1px solid #cce3df; margin-block: 10px;">
+          <p><strong>(b)</strong> Express <span class="math-expr">(1, &minus;2, 5)</span> using <span class="math-expr">(1,1,1), (1,2,3), (2,&minus;1,1)</span>: solving <span class="math-expr">a+b+2c=1, a+2b&minus;c=&minus;2, a+3b+c=5</span> yields <span class="math-expr">a=&minus;6, b=3, c=2</span>, so <strong><span class="math-expr">(1,&minus;2,5) = &minus;6(1,1,1) + 3(1,2,3) + 2(2,&minus;1,1)</span></strong>.</p>
+        </article>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 2</span> Polynomial Linear Combination (Review Q5 / ISA-II)</div>
+          <p><strong>Problem:</strong> Express <span class="math-expr">v = 3t<sup>2</sup> + 5t &minus; 1</span> as a linear combination of <span class="math-expr">p<sub>1</sub> = t<sup>2</sup> + 2t + 1</span>, <span class="math-expr">p<sub>2</sub> = 2t<sup>2</sup> + 5t + 4</span>, and <span class="math-expr">p<sub>3</sub> = t<sup>2</sup> + 3t + 6</span>.</p>
+          <p><strong>Solution:</strong> Comparing coefficients of <span class="math-expr">t<sup>2</sup>, t, 1</span> gives <span class="math-expr">a + 2b + c = 3</span>, <span class="math-expr">2a + 5b + 3c = 5</span>, <span class="math-expr">a + 4b + 6c = &minus;1</span>. Solving yields <span class="math-expr">a = 13/3, b = &minus;1/3, c = &minus;2/3</span>, so:</p>
+          <p><strong><span class="math-expr">v = (13/3)p<sub>1</sub> &minus; (1/3)p<sub>2</sub> &minus; (2/3)p<sub>3</sub></span></strong>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="basis-dimension" class="page-section" aria-labelledby="basis-heading">
+      <div class="section-container content-flow">
+        <h2 id="basis-heading" class="h-section h-section--ink">3. Linear Independence, Basis, Dimension &amp; Row Space</h2>
+        <div class="callout callout--formula">
+          <div class="callout-label">Key Formulas — Independence, Basis &amp; Dimension</div>
+          <ul class="square-list">
+            <li><strong>Linear Independence:</strong> <span class="math-expr">c<sub>1</sub>v<sub>1</sub> + &hellip; + c<sub>k</sub>v<sub>k</sub> = 0</span> holds only when all <span class="math-expr">c<sub>i</sub> = 0</span>. Test: <span class="math-expr">rank = number of vectors</span> (for <em>n</em> vectors in <span class="math-expr">&#8477;<sup>n</sup></span>, independent &hArr; <span class="math-expr">det &ne; 0</span>).</li>
+            <li><strong>Basis &amp; Dimension:</strong> A basis is a linearly independent spanning set. Standard dimensions: <span class="math-expr">dim(&#8477;<sup>n</sup>) = n</span>, <span class="math-expr">dim(P<sub>n</sub>) = n + 1</span>, <span class="math-expr">dim(M<sub>m&times;n</sub>) = mn</span>.</li>
+            <li><strong>Row Space:</strong> Non-zero rows of the echelon form form a basis of the row space, so <span class="math-expr">dim(row space) = rank(A)</span>.</li>
+            <li><strong>Sum &amp; Direct Sum:</strong> <span class="math-expr">dim(W<sub>1</sub> + W<sub>2</sub>) = dim(W<sub>1</sub>) + dim(W<sub>2</sub>) &minus; dim(W<sub>1</sub> &cap; W<sub>2</sub>)</span>. It is a direct sum <span class="math-expr">W<sub>1</sub> &oplus; W<sub>2</sub></span> when <span class="math-expr">W<sub>1</sub> &cap; W<sub>2</sub> = {0}</span>.</li>
+            <li><strong>Coordinates:</strong> If <span class="math-expr">B = {b<sub>1</sub>, &hellip;, b<sub>n</sub>}</span> is a basis and <span class="math-expr">v = c<sub>1</sub>b<sub>1</sub> + &hellip; + c<sub>n</sub>b<sub>n</sub></span>, then <span class="math-expr">[v]<sub>B</sub> = (c<sub>1</sub>, &hellip;, c<sub>n</sub>)</span>.</li>
+          </ul>
+        </div>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 3</span> Basis Test in &#8477;<sup>4</sup> (ISA-II / ESA Model Q2c)</div>
+          <p><strong>Problem:</strong> Determine whether <span class="math-expr">{(1,1,1,1), (1,2,3,2), (2,5,6,4), (2,6,8,5)}</span> forms a basis of <span class="math-expr">&#8477;<sup>4</sup></span>; if not, find the dimension of the spanned subspace.</p>
+          <p><strong>Row Reduction:</strong> <span class="math-expr">R<sub>2</sub>&minus;R<sub>1</sub>=(0,1,2,1)</span>, <span class="math-expr">R<sub>3</sub>&minus;2R<sub>1</sub>=(0,3,4,2)</span>, <span class="math-expr">R<sub>4</sub>&minus;2R<sub>1</sub>=(0,4,6,3)</span>. Next, <span class="math-expr">R<sub>3</sub>&minus;3R<sub>2</sub>=(0,0,&minus;2,&minus;1)</span> and <span class="math-expr">R<sub>4</sub>&minus;4R<sub>2</sub>=(0,0,&minus;2,&minus;1)</span> &rArr; <span class="math-expr">R<sub>4</sub>&minus;R<sub>3</sub> = (0,0,0,0)</span>.</p>
+          <p><strong>Conclusion:</strong> <strong>Rank = 3 &lt; 4</strong>, so these vectors are linearly dependent (<strong>not a basis</strong> of <span class="math-expr">&#8477;<sup>4</sup></span>); the subspace they span has <strong>dimension 3</strong>.</p>
+        </article>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 4</span> Span Condition for Scalar K (Review Q12 / ISA-II Q3b)</div>
+          <p><strong>Problem:</strong> Find <em>K</em> such that <span class="math-expr">Y = (&minus;4, 3, K)<sup>T</sup></span> lies in <span class="math-expr">span{V<sub>1</sub>=(1,&minus;1,&minus;2)<sup>T</sup>, V<sub>2</sub>=(5,&minus;4,&minus;7)<sup>T</sup>, V<sub>3</sub>=(&minus;3,1,0)<sup>T</sup>}</span>.</p>
+          <p><strong>Solution:</strong> Row-reducing augmented matrix <code>[V₁ V₂ V₃ | Y]</code>: <span class="math-expr">R<sub>2</sub>+R<sub>1</sub> = [0 &nbsp; 1 &nbsp; &minus;2 | &minus;1]</span>; <span class="math-expr">R<sub>3</sub>+2R<sub>1</sub> = [0 &nbsp; 3 &nbsp; &minus;6 | K&minus;8]</span>; <span class="math-expr">R<sub>3</sub>&minus;3R<sub>2</sub> = [0 &nbsp; 0 &nbsp; 0 | K&minus;5]</span>. For consistency, <span class="math-expr">K &minus; 5 = 0 &rArr; <strong>K = 5</strong></span>.</p>
+        </article>
+
+        <div class="callout">
+          <div class="callout-label">Application Case Study: Image Compression &amp; RGB Color Space</div>
+          <p>In digital image processing, the rank of a pixel matrix measures its independent visual information, enabling low-rank matrix approximations to compress images cleanly. Similarly, the RGB color space uses <span class="math-expr">&#8477;<sup>3</sup></span> with basis vectors <strong>(Red, Green, Blue)</strong>, so every pixel's color is a coordinate vector <span class="math-expr">(r, g, b)</span>.</p>
+        </div>
+
+        <div class="pager-row">
+          <a class="btn-outline" href="unit2.html">&larr; Previous: Unit 2 Overview</a>
+          <a class="btn-outline" href="unit2-chapter4.html">Next: Chapter 4 — Graph Theory &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-container">
+      <h2 class="footer-heading">Linear Algebra Course Portfolio &bull; Tanaz Sanadi</h2>
+      <p class="footer-sub">Department of Computer Applications, KLE Technological University, Gokul Campus, Hubballi &bull; Course Code: 25EBCB201 / 25ECIB201</p>
+    </div>
+  </footer>
+
+  <dialog id="search-dialog" class="modal-dialog" closedby="any" aria-labelledby="search-dialog-title">
+    <div class="dialog-head">
+      <h2 id="search-dialog-title" class="dialog-title">Search Linear Algebra Portfolio</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <label class="visually-hidden" for="portfolio-search-input">Search chapters, theorems, or Python lab topics</label>
+      <input id="portfolio-search-input" class="search-input" type="search" placeholder="Search e.g. Rank, Gauss-Seidel, Basis, Euler, Kruskal, Lab...">
+      <ul id="portfolio-search-results" class="search-results"></ul>
+    </div>
+  </dialog>
+
+  <dialog id="lightbox-dialog" class="modal-dialog modal-dialog--wide" closedby="any" aria-labelledby="lightbox-caption">
+    <div class="dialog-head">
+      <h2 id="lightbox-caption" class="dialog-title">Diagram Preview</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TANAZ SANADI — Chapter 1: Matrices</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Caveat:wght@600;700&family=Lobster&family=Lora:wght@500;700&family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&family=Pacifico&family=Playfair+Display:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sticky-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header" data-banner-tone="dark">
+    <div class="header-bar">
+      <div class="header-inner">
+        <div class="brand-group"><a class="site-logo" href="index.html">TANAZ SANADI</a></div>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            <span>Menu</span>
+          </button>
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Self Introduction</a></li>
+            <li class="nav-item"><a class="nav-link" href="course-introduction.html">Course Introduction</a></li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-current="page" aria-expanded="false" aria-controls="unit1-menu" popovertarget="unit1-menu">
+                <span>Unit 1</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit1-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit1.html">Unit 1 Overview</a></li>
+                <li><a href="unit1-chapter1.html" aria-current="page">Chapter 1: Matrices</a></li>
+                <li><a href="unit1-chapter2.html">Chapter 2: System of Linear Equations</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit2-menu" popovertarget="unit2-menu">
+                <span>Unit 2</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit2-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit2.html">Unit 2 Overview</a></li>
+                <li><a href="unit2-chapter3.html">Chapter 3: Vector Spaces</a></li>
+                <li><a href="unit2-chapter4.html">Chapter 4: Graph Theory</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit3-menu" popovertarget="unit3-menu">
+                <span>Unit 3</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit3-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit3.html">Unit 3 Overview</a></li>
+                <li><a href="unit3-chapter5.html">Chapter 5: Trees &amp; Optimization</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="lab-assessment.html">Lab Assessment</a></li>
+          </ul>
+          <button class="icon-btn search-open-btn" type="button" aria-label="Search portfolio">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.65" y1="16.65" x2="21" y2="21"></line></svg>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-banner hero-banner--cover" aria-labelledby="page-hero-title">
+      <img class="hero-bg" src="assets/images/banner-math.jpg" alt="" width="1600" height="900" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 id="page-hero-title" class="hero-title hero-title--amatic hero-underline">CHAPTER : 1</h1>
+        <p class="hero-subtitle hero-title--amatic" style="font-size: clamp(2rem, 4vw, 3rem); margin-block-start: 10px;">MATRICES (7 Hours &bull; Unit 1)</p>
+      </div>
+      <a class="hero-scroll-btn" href="#chapter-start" aria-label="Scroll to chapter content">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </a>
+    </section>
+
+    <section id="chapter-start" class="page-section" aria-labelledby="intro-matrices">
+      <div class="section-container content-flow">
+        <h2 id="intro-matrices" class="h-section h-section--ink">1. Introduction &amp; Definition of a Matrix</h2>
+        <p>A <strong>matrix</strong> is a rectangular array of numbers, symbols, or expressions arranged in horizontal <strong>rows</strong> and vertical <strong>columns</strong>. A matrix with <em>m</em> rows and <em>n</em> columns has order <span class="math-expr">m &times; n</span>, and each element is denoted by <span class="math-expr">a<sub>ij</sub></span> (the entry in the <em>i</em>-th row and <em>j</em>-th column).</p>
+        <p>In Computer Science and BCA applications, matrices represent digital image pixel grids, sales and inventory tables, graph adjacency structures, linear transformations in 3D graphics, and datasets in machine learning.</p>
+
+        <h3 class="h-sub">1.1 Types of Matrices</h3>
+        <div tabindex="0" role="region" aria-labelledby="matrix-types-caption" class="table-wrapper">
+          <table class="data-table data-table--stack">
+            <caption id="matrix-types-caption" class="visually-hidden">Types of Matrices</caption>
+            <thead>
+              <tr>
+                <th scope="col">Type</th>
+                <th scope="col">Definition</th>
+                <th scope="col">Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Row / Column Matrix</th><td data-label="Definition">Only 1 row (1 &times; n) or only 1 column (m &times; 1)</td><td data-label="Example"><code>[1 2 3]</code> or <code>[150; 300]</code></td></tr>
+              <tr><th scope="row">Square Matrix</th><td data-label="Definition">Number of rows equals number of columns (n &times; n)</td><td data-label="Example">2 &times; 2 or 3 &times; 3 matrix</td></tr>
+              <tr><th scope="row">Diagonal Matrix</th><td data-label="Definition">Square matrix where all off-diagonal entries are 0</td><td data-label="Example"><code>diag(2, 5, 7)</code></td></tr>
+              <tr><th scope="row">Scalar Matrix</th><td data-label="Definition">Diagonal matrix whose diagonal entries are all equal</td><td data-label="Example"><code>diag(3, 3, 3)</code></td></tr>
+              <tr><th scope="row">Identity Matrix (I)</th><td data-label="Definition">Diagonal entries equal 1, all others 0; AI = IA = A</td><td data-label="Example"><code>I₂ = [1 0; 0 1]</code></td></tr>
+              <tr><th scope="row">Zero / Null Matrix (O)</th><td data-label="Definition">Every element in the matrix is 0</td><td data-label="Example"><code>O = [0 0; 0 0]</code></td></tr>
+              <tr><th scope="row">Upper Triangular</th><td data-label="Definition">All entries below the main diagonal are 0</td><td data-label="Example"><code>[1 2 3; 0 4 5; 0 0 6]</code></td></tr>
+              <tr><th scope="row">Lower Triangular</th><td data-label="Definition">All entries above the main diagonal are 0</td><td data-label="Example"><code>[1 0 0; 2 3 0; 4 5 6]</code></td></tr>
+              <tr><th scope="row">Symmetric Matrix</th><td data-label="Definition">Square matrix equal to its transpose: A<sup>T</sup> = A (a<sub>ij</sub> = a<sub>ji</sub>)</td><td data-label="Example"><code>[1 2; 2 5]</code></td></tr>
+              <tr><th scope="row">Skew-Symmetric</th><td data-label="Definition">Square matrix with A<sup>T</sup> = &minus;A (diagonal entries are 0)</td><td data-label="Example"><code>[0 3; -3 0]</code></td></tr>
+              <tr><th scope="row">Singular / Non-Singular</th><td data-label="Definition">Singular if det(A) = 0; Non-singular if det(A) &ne; 0 (invertible)</td><td data-label="Example"><code>det([1 5 4; 0 3 2; 2 3 10]) = 20</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section page-section--tinted" aria-labelledby="ops-heading">
+      <div class="section-container content-flow">
+        <h2 id="ops-heading" class="h-section h-section--ink">2. Operations on Matrices</h2>
+        <ul class="square-list">
+          <li><strong>Addition &amp; Subtraction:</strong> Defined only for matrices of the same order; add or subtract corresponding entries.</li>
+          <li><strong>Scalar Multiplication:</strong> For a scalar <em>k</em>, <em>kA</em> multiplies every entry of <em>A</em> by <em>k</em>.</li>
+          <li><strong>Matrix Multiplication:</strong> If <em>A</em> is <em>m &times; n</em> and <em>B</em> is <em>n &times; p</em>, the product <em>AB</em> has order <em>m &times; p</em>. Requirement: columns of <em>A</em> must equal rows of <em>B</em>.</li>
+          <li><strong>Transpose (A<sup>T</sup>):</strong> Interchange rows and columns so that (A<sup>T</sup>)<sub>ij</sub> = a<sub>ji</sub>.</li>
+        </ul>
+
+        <div class="callout callout--formula">
+          <div class="callout-label">Key Formulas — Matrix Algebra</div>
+          <p class="math-expr">(AB)<sub>ij</sub> = a<sub>i1</sub>b<sub>1j</sub> + a<sub>i2</sub>b<sub>2j</sub> + &hellip; + a<sub>in</sub>b<sub>nj</sub></p>
+          <p class="math-expr">(A + B)<sup>T</sup> = A<sup>T</sup> + B<sup>T</sup> &nbsp;&bull;&nbsp; (AB)<sup>T</sup> = B<sup>T</sup>A<sup>T</sup> &nbsp;&bull;&nbsp; (A<sup>T</sup>)<sup>T</sup> = A</p>
+          <p>In general, <strong>AB &ne; BA</strong> (not commutative), while associative <strong>(AB)C = A(BC)</strong> and distributive <strong>A(B + C) = AB + AC</strong> laws hold.</p>
+        </div>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 1</span> Company Sales Addition, Difference &amp; Total Bill (Review Q1 &amp; Q2)</div>
+          <p><strong>(a)</strong> Given quarterly sales matrices for Company A and Company B, find <strong>A + B</strong> and <strong>A &minus; B</strong>:</p>
+          <div class="math-row">
+            <span class="matrix-wrap"><strong>A =</strong> <span class="matrix-box matrix-box--2"><span>150</span><span>120</span><span>130</span><span>160</span></span></span>
+            <span class="matrix-wrap"><strong>B =</strong> <span class="matrix-box matrix-box--2"><span>100</span><span>140</span><span>150</span><span>155</span></span></span>
+            <span class="matrix-wrap"><strong>A + B =</strong> <span class="matrix-box matrix-box--2"><span>250</span><span>260</span><span>280</span><span>315</span></span></span>
+            <span class="matrix-wrap"><strong>A &minus; B =</strong> <span class="matrix-box matrix-box--2"><span>50</span><span>&minus;20</span><span>&minus;20</span><span>5</span></span></span>
+          </div>
+          <p><strong>(b) Total Bill (Matrix Multiplication):</strong> Quantity <span class="math-expr">Q = [4 &nbsp; 2]</span> and Price <span class="math-expr">P = [150; 300]<sup>T</sup></span>.</p>
+          <p>Total = <span class="math-expr">QP = 4(150) + 2(300) = 600 + 600 = <strong>1200</strong></span>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="echelon-rank" class="page-section" aria-labelledby="echelon-heading">
+      <div class="section-container content-flow">
+        <h2 id="echelon-heading" class="h-section h-section--ink">3. Elementary Transformations, Echelon Form &amp; Rank</h2>
+        <p>Three elementary row operations preserve the rank and solution set of a matrix:</p>
+        <ol class="num-list">
+          <li><strong>Row Swap (Interchange):</strong> <span class="math-expr">R<sub>i</sub> &harr; R<sub>j</sub></span></li>
+          <li><strong>Row Scaling:</strong> <span class="math-expr">R<sub>i</sub> &rarr; kR<sub>i</sub></span> (where <span class="math-expr">k &ne; 0</span>)</li>
+          <li><strong>Row Replacement:</strong> <span class="math-expr">R<sub>i</sub> &rarr; R<sub>i</sub> + kR<sub>j</sub></span></li>
+        </ol>
+        <ul class="square-list">
+          <li><strong>Row Echelon Form (REF):</strong> All zero rows lie at the bottom; the first non-zero entry (leading entry / pivot) in each non-zero row is strictly to the right of the leading entry in the row above.</li>
+          <li><strong>Reduced Row Echelon Form (RREF):</strong> REF where every leading entry is 1 and all other entries in its pivot column are 0.</li>
+          <li><strong>Rank of a Matrix &rho;(A):</strong> Number of non-zero rows in echelon form (maximum number of linearly independent rows or columns).</li>
+        </ul>
+
+        <figure class="diagram-figure">
+          <button class="diagram-trigger" type="button" aria-label="Enlarge Matrix Row Echelon Reduction Diagram">
+            <img src="assets/images/diagram-matrix-operations.svg" alt="Matrix reduction diagram transforming A = [[1,2,3],[2,4,7],[3,6,10]] into REF and RREF showing Rank = 2" width="760" height="280">
+          </button>
+          <figcaption class="diagram-caption">Figure 1.1: Elementary row reduction from original matrix to REF and RREF revealing Rank(A) = 2. (Click diagram to zoom)</figcaption>
+        </figure>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 2</span> RREF and Rank via Elementary Operations (Review Q5 &amp; Q6)</div>
+          <p><strong>Problem:</strong> Reduce <span class="math-expr">A = [[1, 2, 3], [2, 4, 7], [3, 6, 10]]</span> to RREF and find its rank.</p>
+          <p><strong>Step 1:</strong> Apply <span class="math-expr">R<sub>2</sub> &rarr; R<sub>2</sub> &minus; 2R<sub>1</sub></span> giving <code>[0 0 1]</code>, and <span class="math-expr">R<sub>3</sub> &rarr; R<sub>3</sub> &minus; 3R<sub>1</sub></span> giving <code>[0 0 1]</code>.</p>
+          <p><strong>Step 2:</strong> Apply <span class="math-expr">R<sub>3</sub> &rarr; R<sub>3</sub> &minus; R<sub>2</sub></span> giving zero row <code>[0 0 0]</code> (this is REF).</p>
+          <p><strong>Step 3:</strong> Apply <span class="math-expr">R<sub>1</sub> &rarr; R<sub>1</sub> &minus; 3R<sub>2</sub></span> to clear above the second pivot:</p>
+          <div class="math-row">
+            <span class="matrix-wrap"><strong>REF =</strong> <span class="matrix-box matrix-box--3"><span>1</span><span>2</span><span>3</span><span>0</span><span>0</span><span>1</span><span>0</span><span>0</span><span>0</span></span></span>
+            <span class="matrix-wrap"><strong>RREF =</strong> <span class="matrix-box matrix-box--3"><span>1</span><span>2</span><span>0</span><span>0</span><span>0</span><span>1</span><span>0</span><span>0</span><span>0</span></span></span>
+          </div>
+          <p><strong>Conclusion:</strong> There are 2 non-zero rows in echelon form, so <strong>rank(A) = 2</strong>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="determinant-inverse" class="page-section page-section--tinted" aria-labelledby="det-inv-heading">
+      <div class="section-container content-flow">
+        <h2 id="det-inv-heading" class="h-section h-section--ink">4. Determinants &amp; Inverse of a Matrix</h2>
+        <div class="callout callout--formula">
+          <div class="callout-label">Key Formulas — Determinant &amp; Inverse</div>
+          <p><strong>2 &times; 2 Determinant:</strong> <span class="math-expr">det [a b; c d] = ad &minus; bc</span></p>
+          <p><strong>3 &times; 3 Expansion (Row 1):</strong> <span class="math-expr">det(A) = a<sub>11</sub>(a<sub>22</sub>a<sub>33</sub> &minus; a<sub>23</sub>a<sub>32</sub>) &minus; a<sub>12</sub>(a<sub>21</sub>a<sub>33</sub> &minus; a<sub>23</sub>a<sub>31</sub>) + a<sub>13</sub>(a<sub>21</sub>a<sub>32</sub> &minus; a<sub>22</sub>a<sub>31</sub>)</span></p>
+          <p><strong>Properties:</strong> <span class="math-expr">det(AB) = det(A)&middot;det(B)</span>, <span class="math-expr">det(A<sup>T</sup>) = det(A)</span>, two equal rows &rArr; <span class="math-expr">det = 0</span>, and an <em>n &times; n</em> matrix has full rank <em>n</em> iff <span class="math-expr">det(A) &ne; 0</span>.</p>
+          <p><strong>Inverse:</strong> <span class="math-expr">A<sup>&minus;1</sup> = adj(A) / det(A)</span> exists only when <span class="math-expr">det(A) &ne; 0</span>, where <span class="math-expr">adj(A)</span> is the transpose of the cofactor matrix. Also <span class="math-expr">(AB)<sup>&minus;1</sup> = B<sup>&minus;1</sup>A<sup>&minus;1</sup></span>.</p>
+        </div>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 3</span> Determinant &amp; Inverse of a 3 &times; 3 Matrix (Review Q3 / ISA)</div>
+          <p><strong>Problem:</strong> Find <span class="math-expr">det(B)</span> and <span class="math-expr">B<sup>&minus;1</sup></span> for <span class="math-expr">B = [[1, 5, 4], [0, 3, 2], [2, 3, 10]]</span>.</p>
+          <p><strong>Step 1 (Determinant):</strong> <span class="math-expr">det(B) = 1(3&times;10 &minus; 2&times;3) &minus; 5(0&times;10 &minus; 2&times;2) + 4(0&times;3 &minus; 3&times;2) = 24 + 20 &minus; 24 = <strong>20 &ne; 0</strong></span> (Non-singular, so rank = 3 and inverse exists).</p>
+          <p><strong>Step 2 (Cofactors):</strong> <span class="math-expr">C<sub>11</sub>=24, C<sub>12</sub>=4, C<sub>13</sub>=&minus;6, C<sub>21</sub>=&minus;38, C<sub>22</sub>=2, C<sub>23</sub>=7, C<sub>31</sub>=&minus;2, C<sub>32</sub>=&minus;2, C<sub>33</sub>=3</span>.</p>
+          <p><strong>Step 3 (Adjoint &amp; Inverse):</strong></p>
+          <div class="math-row">
+            <span class="matrix-wrap"><strong>adj(B) =</strong> <span class="matrix-box matrix-box--3"><span>24</span><span>&minus;38</span><span>&minus;2</span><span>4</span><span>2</span><span>&minus;2</span><span>&minus;6</span><span>7</span><span>3</span></span></span>
+            <span class="matrix-wrap"><strong>B<sup>&minus;1</sup> = (1/20) adj(B) =</strong> <span class="matrix-box matrix-box--3"><span>6/5</span><span>&minus;19/10</span><span>&minus;1/10</span><span>1/5</span><span>1/10</span><span>&minus;1/10</span><span>&minus;3/10</span><span>7/20</span><span>3/20</span></span></span>
+          </div>
+        </article>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 4</span> Rank &amp; Inverse (ISA / ESA Model Paper Q1a)</div>
+          <p><strong>Problem:</strong> Find the rank and inverse of <span class="math-expr">A = [[6, &minus;2, 2], [&minus;2, 3, &minus;1], [2, &minus;1, 3]]</span>.</p>
+          <p><strong>Solution:</strong> Expanding along Row 1: <span class="math-expr">det(A) = 6(9 &minus; 1) &minus; (&minus;2)(&minus;6 + 2) + 2(2 &minus; 6) = 48 &minus; 8 &minus; 8 = <strong>32 &ne; 0</strong></span>.</p>
+          <p>Since <span class="math-expr">det(A) &ne; 0</span> for a 3 &times; 3 matrix, <strong>rank(A) = 3</strong>, and <span class="math-expr">A<sup>&minus;1</sup> = (1/32)&middot;[[8, 4, &minus;4], [4, 14, 2], [&minus;4, 2, 14]]</span>.</p>
+        </article>
+
+        <div class="pager-row">
+          <a class="btn-outline" href="unit1.html">&larr; Previous: Unit 1 Overview</a>
+          <a class="btn-outline" href="unit1-chapter2.html">Next: Chapter 2 — Linear Systems &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-container">
+      <h2 class="footer-heading">Linear Algebra Course Portfolio &bull; Tanaz Sanadi</h2>
+      <p class="footer-sub">Department of Computer Applications, KLE Technological University, Gokul Campus, Hubballi &bull; Course Code: 25EBCB201 / 25ECIB201</p>
+    </div>
+  </footer>
+
+  <dialog id="search-dialog" class="modal-dialog" closedby="any" aria-labelledby="search-dialog-title">
+    <div class="dialog-head">
+      <h2 id="search-dialog-title" class="dialog-title">Search Linear Algebra Portfolio</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <label class="visually-hidden" for="portfolio-search-input">Search chapters, theorems, or Python lab topics</label>
+      <input id="portfolio-search-input" class="search-input" type="search" placeholder="Search e.g. Rank, Gauss-Seidel, Basis, Euler, Kruskal, Lab...">
+      <ul id="portfolio-search-results" class="search-results"></ul>
+    </div>
+  </dialog>
+
+  <dialog id="lightbox-dialog" class="modal-dialog modal-dialog--wide" closedby="any" aria-labelledby="lightbox-caption">
+    <div class="dialog-head">
+      <h2 id="lightbox-caption" class="dialog-title">Diagram Preview</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-labelledby="tt-title tt-desc">
+  <title id="tt-title">Binary Tree Traversals: Preorder, Inorder, and Postorder</title>
+  <desc id="tt-desc">Dark slate chalkboard-style diagram displaying binary tree A with children B and C, leaves D, E, F, G, and Preorder, Inorder, and Postorder traversal sequences.</desc>
+  <rect width="760" height="330" rx="10" fill="#1e242b"/>
+  <rect x="8" y="8" width="744" height="314" rx="8" fill="none" stroke="#36414d" stroke-width="1"/>
+  <text x="32" y="40" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Tree Traversals (Preorder, Inorder, Postorder)</text>
+
+  <!-- Tree on Left -->
+  <g stroke="#8aa1b8" stroke-width="2.4">
+    <line x1="175" y1="95" x2="105" y2="170"/>
+    <line x1="175" y1="95" x2="245" y2="170"/>
+    <line x1="105" y1="170" x2="65" y2="255"/>
+    <line x1="105" y1="170" x2="145" y2="255"/>
+    <line x1="245" y1="170" x2="205" y2="255"/>
+    <line x1="245" y1="170" x2="285" y2="255"/>
+  </g>
+  <g fill="#2b3642" stroke="#858cb8" stroke-width="2.4">
+    <circle cx="175" cy="95" r="20"/>
+    <circle cx="105" cy="170" r="20"/>
+    <circle cx="245" cy="170" r="20"/>
+    <circle cx="65" cy="255" r="19"/>
+    <circle cx="145" cy="255" r="19"/>
+    <circle cx="205" cy="255" r="19"/>
+    <circle cx="285" cy="255" r="19"/>
+  </g>
+  <g font-family="Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="175" y="100">A</text>
+    <text x="105" y="175">B</text><text x="245" y="175">C</text>
+    <text x="65" y="260">D</text><text x="145" y="260">E</text>
+    <text x="205" y="260">F</text><text x="285" y="260">G</text>
+  </g>
+
+  <!-- Traversal Sequences on Right -->
+  <rect x="345" y="64" width="385" height="72" rx="8" fill="#27313b" stroke="#45b5a8" stroke-width="1.2"/>
+  <text x="363" y="90" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#5bd4c5">1. Preorder (Root → Left → Right)</text>
+  <text x="363" y="118" font-family="Courier New, monospace" font-size="16" font-weight="700" fill="#ffffff">A  B  D  E  C  F  G</text>
+
+  <rect x="345" y="150" width="385" height="72" rx="8" fill="#27313b" stroke="#858cb8" stroke-width="1.2"/>
+  <text x="363" y="176" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#b4bce8">2. Inorder (Left → Root → Right)</text>
+  <text x="363" y="204" font-family="Courier New, monospace" font-size="16" font-weight="700" fill="#ffffff">D  B  E  A  F  C  G</text>
+
+  <rect x="345" y="236" width="385" height="72" rx="8" fill="#27313b" stroke="#e59a54" stroke-width="1.2"/>
+  <text x="363" y="262" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2b272">3. Postorder (Left → Right → Root)</text>
+  <text x="363" y="290" font-family="Courier New, monospace" font-size="16" font-weight="700" fill="#ffffff">D  E  B  F  G  C  A</text>
+</svg>

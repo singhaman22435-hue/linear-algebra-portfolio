@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TANAZ SANADI — Chapter 2: System of Linear Equations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Caveat:wght@600;700&family=Lobster&family=Lora:wght@500;700&family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&family=Pacifico&family=Playfair+Display:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sticky-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header" data-banner-tone="dark">
+    <div class="header-bar">
+      <div class="header-inner">
+        <div class="brand-group"><a class="site-logo" href="index.html">TANAZ SANADI</a></div>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            <span>Menu</span>
+          </button>
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Self Introduction</a></li>
+            <li class="nav-item"><a class="nav-link" href="course-introduction.html">Course Introduction</a></li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-current="page" aria-expanded="false" aria-controls="unit1-menu" popovertarget="unit1-menu">
+                <span>Unit 1</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit1-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit1.html">Unit 1 Overview</a></li>
+                <li><a href="unit1-chapter1.html">Chapter 1: Matrices</a></li>
+                <li><a href="unit1-chapter2.html" aria-current="page">Chapter 2: System of Linear Equations</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit2-menu" popovertarget="unit2-menu">
+                <span>Unit 2</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit2-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit2.html">Unit 2 Overview</a></li>
+                <li><a href="unit2-chapter3.html">Chapter 3: Vector Spaces</a></li>
+                <li><a href="unit2-chapter4.html">Chapter 4: Graph Theory</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit3-menu" popovertarget="unit3-menu">
+                <span>Unit 3</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit3-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit3.html">Unit 3 Overview</a></li>
+                <li><a href="unit3-chapter5.html">Chapter 5: Trees &amp; Optimization</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="lab-assessment.html">Lab Assessment</a></li>
+          </ul>
+          <button class="icon-btn search-open-btn" type="button" aria-label="Search portfolio">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.65" y1="16.65" x2="21" y2="21"></line></svg>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-banner hero-banner--cover" aria-labelledby="page-hero-title">
+      <img class="hero-bg" src="assets/images/banner-math.jpg" alt="" width="1600" height="900" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 id="page-hero-title" class="hero-title hero-title--caveat hero-underline">CHAPTER : 2</h1>
+        <p class="hero-subtitle hero-title--caveat" style="font-size: clamp(1.45rem, 3.2vw, 2.35rem); margin-block-start: 10px;">System of Linear Equations (10 Hours &bull; Unit 1)</p>
+      </div>
+      <a class="hero-scroll-btn" href="#chapter-start" aria-label="Scroll to chapter content">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </a>
+    </section>
+
+    <section id="chapter-start" class="page-section" aria-labelledby="consistency-heading">
+      <div class="section-container content-flow">
+        <h2 id="consistency-heading" class="h-section h-section--ink">1. Matrix Form &amp; Consistency (Rank Test)</h2>
+        <p>A system of linear equations is written in matrix form as <span class="math-expr"><strong>AX = B</strong></span>, where <em>A</em> is the coefficient matrix, <em>X</em> is the column vector of unknowns, and <em>B</em> is the constants vector. The <strong>augmented matrix</strong> <code>[A | B]</code> combines <em>A</em> and <em>B</em> side by side.</p>
+
+        <div class="callout callout--formula">
+          <div class="callout-label">Key Formulas — Consistency Rank Criterion (n unknowns)</div>
+          <ul class="square-list">
+            <li><span class="math-expr">rank(A) = rank([A | B]) = n</span> &rArr; <strong>Consistent with a UNIQUE solution</strong></li>
+            <li><span class="math-expr">rank(A) = rank([A | B]) = r &lt; n</span> &rArr; <strong>Consistent with INFINITELY MANY solutions</strong> (with <span class="math-expr">n &minus; r</span> free variables)</li>
+            <li><span class="math-expr">rank(A) &ne; rank([A | B])</span> &rArr; <strong>INCONSISTENT</strong> (no solution exists)</li>
+          </ul>
+        </div>
+
+        <figure class="diagram-figure">
+          <button class="diagram-trigger" type="button" aria-label="Enlarge Eigenvector and Consistency Diagram">
+            <img src="assets/images/diagram-eigen-power.svg" alt="Geometric intuition of eigenvector scaling Av = lambda v alongside the AX = B rank consistency decision table" width="760" height="280">
+          </button>
+          <figcaption class="diagram-caption">Figure 2.1: Geometric action of eigenvectors (Av = &lambda;v) and the rank consistency decision criteria. (Click to zoom)</figcaption>
+        </figure>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 1</span> Values of &lambda; and &mu; for Consistency (ISA/ESA Q3a)</div>
+          <p><strong>System:</strong> <span class="math-expr">x + y + z = 6</span>, &nbsp;<span class="math-expr">x + 2y + 3z = 10</span>, &nbsp;<span class="math-expr">x + 2y + &lambda;z = &mu;</span>.</p>
+          <p><strong>Row Operations:</strong> <span class="math-expr">R<sub>2</sub> &minus; R<sub>1</sub> &rArr; [0 &nbsp; 1 &nbsp; 2 | 4]</span>; &nbsp;<span class="math-expr">R<sub>3</sub> &minus; R<sub>1</sub> &rArr; [0 &nbsp; 1 &nbsp; &lambda;&minus;1 | &mu;&minus;6]</span>; &nbsp;<span class="math-expr">R<sub>3</sub> &minus; R<sub>2</sub> &rArr; [0 &nbsp; 0 &nbsp; &lambda;&minus;3 | &mu;&minus;10]</span>.</p>
+          <ul class="square-list">
+            <li><strong>Unique solution:</strong> <span class="math-expr">&lambda; &ne; 3</span> (rank(A) = rank([A|B]) = 3)</li>
+            <li><strong>Infinitely many solutions:</strong> <span class="math-expr">&lambda; = 3</span> and <span class="math-expr">&mu; = 10</span> (rank(A) = rank([A|B]) = 2 &lt; 3)</li>
+            <li><strong>No solution (inconsistent):</strong> <span class="math-expr">&lambda; = 3</span> and <span class="math-expr">&mu; &ne; 10</span> (rank(A) = 2 &ne; rank([A|B]) = 3)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="page-section page-section--tinted" aria-labelledby="direct-methods-heading">
+      <div class="section-container content-flow">
+        <h2 id="direct-methods-heading" class="h-section h-section--ink">2. Direct Methods: Gauss Elimination &amp; Gauss-Jordan</h2>
+        <ul class="square-list">
+          <li><strong>Gauss Elimination:</strong> Reduce the augmented matrix <code>[A | B]</code> to upper triangular (REF) form using elementary row operations, then solve from bottom to top using <strong>back substitution</strong>.</li>
+          <li><strong>Gauss-Jordan Method:</strong> Reduce <code>[A | B]</code> completely to diagonal/identity form <code>[I | X]</code> so the solution vector appears directly without back substitution.</li>
+        </ul>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 2</span> Gauss Elimination &amp; Gauss-Jordan Solutions (ISA/ESA Q1b &amp; Q2b)</div>
+          <p><strong>(a) Gauss Elimination (ISA Q2b):</strong> Solve <span class="math-expr">4x + y + z = 4</span>, <span class="math-expr">x + 4y &minus; 2z = 4</span>, <span class="math-expr">3x + 2y &minus; 4z = 6</span>.</p>
+          <p><span class="math-expr">R<sub>2</sub> &rarr; 4R<sub>2</sub> &minus; R<sub>1</sub>: [0 &nbsp; 15 &nbsp; &minus;9 | 12]</span>; <span class="math-expr">R<sub>3</sub> &rarr; 4R<sub>3</sub> &minus; 3R<sub>1</sub>: [0 &nbsp; 5 &nbsp; &minus;19 | 12]</span>; <span class="math-expr">R<sub>3</sub> &rarr; 3R<sub>3</sub> &minus; R<sub>2</sub>: [0 &nbsp; 0 &nbsp; &minus;48 | 24]</span>.</p>
+          <p>Back substitution: <span class="math-expr">z = &minus;1/2</span>; &nbsp;<span class="math-expr">15y &minus; 9(&minus;1/2) = 12 &rArr; y = 1/2</span>; &nbsp;<span class="math-expr">4x + 1/2 &minus; 1/2 = 4 &rArr; x = 1</span>. <strong>Solution: (1, 1/2, &minus;1/2)</strong>.</p>
+          <hr style="border: 0; border-top: 1px solid #cce3df; margin-block: 10px;">
+          <p><strong>(b) Gauss-Jordan (ISA/ESA Q1b):</strong> Solve <span class="math-expr">x + y + z = 9</span>, <span class="math-expr">2x &minus; 3y + 4z = 13</span>, <span class="math-expr">3x + 4y + 5z = 40</span>.</p>
+          <div class="math-row">
+            <span class="matrix-wrap"><span class="matrix-box matrix-box--aug"><span>1</span><span>1</span><span>1</span><span class="aug-divider">9</span><span>2</span><span>&minus;3</span><span>4</span><span class="aug-divider">13</span><span>3</span><span>4</span><span>5</span><span class="aug-divider">40</span></span></span>
+            <span>&rarr;</span>
+            <span class="matrix-wrap"><span class="matrix-box matrix-box--aug"><span>1</span><span>0</span><span>0</span><span class="aug-divider">1</span><span>0</span><span>1</span><span>0</span><span class="aug-divider">3</span><span>0</span><span>0</span><span>1</span><span class="aug-divider">5</span></span></span>
+          </div>
+          <p>Operations: <span class="math-expr">R<sub>2</sub>&minus;2R<sub>1</sub>, R<sub>3</sub>&minus;3R<sub>1</sub>, R<sub>2</sub>&harr;R<sub>3</sub>, R<sub>3</sub>+5R<sub>2</sub> &rArr; z = 5</span>; clearing upwards gives <span class="math-expr">y = 3, x = 1</span>. <strong>Solution: (1, 3, 5)</strong>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gauss-seidel" class="page-section" aria-labelledby="gs-heading">
+      <div class="section-container content-flow">
+        <h2 id="gs-heading" class="h-section h-section--ink">3. Iterative Method: Gauss-Seidel Method</h2>
+        <p>First rearrange the equations so the coefficient matrix is <strong>diagonally dominant</strong>: <span class="math-expr">|a<sub>ii</sub>| &gt; &Sigma;<sub>j&ne;i</sub> |a<sub>ij</sub>|</span> for every row (guarantees convergence). Express each variable in terms of the others and immediately substitute the most recently computed values within the same iteration.</p>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 3</span> Gauss-Seidel 3 Iterations (ISA/ESA Q1c)</div>
+          <p><strong>Problem:</strong> Solve <span class="math-expr">2x + 10y + z = 13</span>, <span class="math-expr">2x + 2y + 10z = 14</span>, <span class="math-expr">10x + y + z = 12</span> starting from <span class="math-expr">(0, 0, 0)</span>.</p>
+          <p><strong>Rearrange for Diagonal Dominance:</strong> <span class="math-expr">x = (12 &minus; y &minus; z)/10</span>, <span class="math-expr">y = (13 &minus; 2x &minus; z)/10</span>, <span class="math-expr">z = (14 &minus; 2x &minus; 2y)/10</span>.</p>
+          <div tabindex="0" role="region" aria-labelledby="gs-table-caption" class="table-wrapper">
+            <table class="data-table data-table--stack">
+              <caption id="gs-table-caption" class="visually-hidden">Gauss-Seidel iteration values</caption>
+              <thead><tr><th scope="col">Iteration</th><th scope="col">x</th><th scope="col">y</th><th scope="col">z</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">1</th><td data-label="x">1.2000</td><td data-label="y">1.0600</td><td data-label="z">0.9480</td></tr>
+                <tr><th scope="row">2</th><td data-label="x">0.9992</td><td data-label="y">1.0054</td><td data-label="z">0.9991</td></tr>
+                <tr><th scope="row">3</th><td data-label="x">0.9996</td><td data-label="y">1.0002</td><td data-label="z">1.0001</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Conclusion:</strong> Iterates converge rapidly toward the exact solution <strong>(1, 1, 1)</strong>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="eigen-power" class="page-section page-section--tinted" aria-labelledby="eigen-heading">
+      <div class="section-container content-flow">
+        <h2 id="eigen-heading" class="h-section h-section--ink">4. Eigenvalues, Eigenvectors, Power Method &amp; Applications</h2>
+        <p>For a square matrix <em>A</em> and non-zero vector <strong>v</strong>, if <span class="math-expr"><strong>Av = &lambda;v</strong></span>, then <span class="math-expr">&lambda;</span> is an <strong>eigenvalue</strong> and <strong>v</strong> is its corresponding <strong>eigenvector</strong> (the matrix scales <strong>v</strong> without changing its direction).</p>
+
+        <div class="callout callout--formula">
+          <div class="callout-label">Key Formulas — Eigenvalues &amp; Power Method</div>
+          <ul class="square-list">
+            <li><strong>Characteristic Equation:</strong> <span class="math-expr">det(A &minus; &lambda;I) = 0</span>; for each &lambda;, solve <span class="math-expr">(A &minus; &lambda;I)v = 0</span>.</li>
+            <li><strong>Quick Checks:</strong> Sum of eigenvalues = <span class="math-expr">trace(A)</span>; Product of eigenvalues = <span class="math-expr">det(A)</span>; for triangular/diagonal matrices, eigenvalues equal the diagonal entries.</li>
+            <li><strong>Power Method Steps:</strong> Start with initial vector <span class="math-expr">x<sub>0</sub></span> &rarr; compute <span class="math-expr">y = A x<sub>k</sub></span> &rarr; divide by the largest-magnitude component of <em>y</em> (this scalar approximates the dominant <span class="math-expr">&lambda;<sub>max</sub></span> and the normalized vector becomes <span class="math-expr">x<sub>k+1</sub></span>) &rarr; repeat until stable.</li>
+          </ul>
+        </div>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 4</span> Eigenvalues/Eigenvectors (ISA/ESA Q3b) &amp; Power Method</div>
+          <p><strong>(a)</strong> Find eigenvalues and eigenvectors of <span class="math-expr">A = [[2, 0, 1], [0, 2, 0], [1, 0, 2]]</span>.</p>
+          <p><span class="math-expr">det(A &minus; &lambda;I) = (2 &minus; &lambda;)[(2 &minus; &lambda;)<sup>2</sup> &minus; 1] = (2 &minus; &lambda;)(1 &minus; &lambda;)(3 &minus; &lambda;) = 0 &rArr; &lambda; = 1, 2, 3</span>.</p>
+          <ul class="square-list">
+            <li>For <span class="math-expr">&lambda; = 1</span>: <span class="math-expr">y = 0, x = &minus;z</span> &rArr; eigenvector <strong>(1, 0, &minus;1)</strong></li>
+            <li>For <span class="math-expr">&lambda; = 2</span>: <span class="math-expr">x = z = 0, y free</span> &rArr; eigenvector <strong>(0, 1, 0)</strong></li>
+            <li>For <span class="math-expr">&lambda; = 3</span>: <span class="math-expr">y = 0, x = z</span> &rArr; eigenvector <strong>(1, 0, 1)</strong></li>
+          </ul>
+          <p>Check: sum = <span class="math-expr">1+2+3 = 6 = trace(A)</span>; product = <span class="math-expr">6 = det(A)</span>.</p>
+          <hr style="border: 0; border-top: 1px solid #cce3df; margin-block: 10px;">
+          <p><strong>(b) Power Method:</strong> <span class="math-expr">A = [[2, 1], [1, 2]]</span>, <span class="math-expr">x<sub>0</sub> = (1, 0)</span>:</p>
+          <div tabindex="0" role="region" aria-labelledby="pm-table-caption" class="table-wrapper">
+            <table class="data-table data-table--stack">
+              <caption id="pm-table-caption" class="visually-hidden">Power method iterations</caption>
+              <thead><tr><th scope="col">k</th><th scope="col">y = Ax<sub>k&minus;1</sub></th><th scope="col">Largest Component (&lambda; estimate)</th><th scope="col">Next x<sub>k</sub></th></tr></thead>
+              <tbody>
+                <tr><th scope="row">1</th><td data-label="y">(2, 1)</td><td data-label="Estimate">2</td><td data-label="Next x">(1, 0.5)</td></tr>
+                <tr><th scope="row">2</th><td data-label="y">(2.5, 2)</td><td data-label="Estimate">2.5</td><td data-label="Next x">(1, 0.8)</td></tr>
+                <tr><th scope="row">3</th><td data-label="y">(2.8, 2.6)</td><td data-label="Estimate">2.8</td><td data-label="Next x">(1, 0.9286)</td></tr>
+                <tr><th scope="row">4</th><td data-label="y">(2.9286, 2.8571)</td><td data-label="Estimate">2.9286</td><td data-label="Next x">(1, 0.9756)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Converges to dominant eigenvalue <strong>&lambda;<sub>max</sub> = 3</strong> and eigenvector <strong>(1, 1)</strong>.</p>
+        </article>
+
+        <h3 class="h-sub">5. Engineering Application Case Studies</h3>
+        <ul class="square-list">
+          <li><strong>Markov Chain &amp; Population Shift:</strong> A city-suburb migration matrix <span class="math-expr">P = [[0.9, 0.2], [0.1, 0.8]]</span> stabilizes at <span class="math-expr">Pv = v</span> (eigenvalue 1), giving <span class="math-expr">v &prop; (2, 1)</span> (2/3 city, 1/3 suburb).</li>
+          <li><strong>Computer Science (PageRank):</strong> Google PageRank computes the dominant eigenvector of the web link transition matrix using the Power Method.</li>
+          <li><strong>Electrical Circuits, Civil &amp; Mechanical Systems:</strong> Mesh current analysis (Kirchhoff's laws), structural truss equilibrium, and traffic-flow balance reduce directly to <span class="math-expr">AX = B</span>.</li>
+        </ul>
+
+        <div class="pager-row">
+          <a class="btn-outline" href="unit1-chapter1.html">&larr; Previous: Chapter 1 — Matrices</a>
+          <a class="btn-outline" href="unit2.html">Next: Unit 2 Overview &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-container">
+      <h2 class="footer-heading">Linear Algebra Course Portfolio &bull; Tanaz Sanadi</h2>
+      <p class="footer-sub">Department of Computer Applications, KLE Technological University, Gokul Campus, Hubballi &bull; Course Code: 25EBCB201 / 25ECIB201</p>
+    </div>
+  </footer>
+
+  <dialog id="search-dialog" class="modal-dialog" closedby="any" aria-labelledby="search-dialog-title">
+    <div class="dialog-head">
+      <h2 id="search-dialog-title" class="dialog-title">Search Linear Algebra Portfolio</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <label class="visually-hidden" for="portfolio-search-input">Search chapters, theorems, or Python lab topics</label>
+      <input id="portfolio-search-input" class="search-input" type="search" placeholder="Search e.g. Rank, Gauss-Seidel, Basis, Euler, Kruskal, Lab...">
+      <ul id="portfolio-search-results" class="search-results"></ul>
+    </div>
+  </dialog>
+
+  <dialog id="lightbox-dialog" class="modal-dialog modal-dialog--wide" closedby="any" aria-labelledby="lightbox-caption">
+    <div class="dialog-head">
+      <h2 id="lightbox-caption" class="dialog-title">Diagram Preview</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
+    </div>
+  </dialog>
+</body>
+</html>

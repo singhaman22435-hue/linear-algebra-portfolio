@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TANAZ SANADI — Chapter 5: Trees &amp; Optimization</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Caveat:wght@600;700&family=Lobster&family=Lora:wght@500;700&family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&family=Pacifico&family=Playfair+Display:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sticky-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header" data-banner-tone="light">
+    <div class="header-bar">
+      <div class="header-inner">
+        <div class="brand-group"><a class="site-logo" href="index.html">TANAZ SANADI</a></div>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            <span>Menu</span>
+          </button>
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Self Introduction</a></li>
+            <li class="nav-item"><a class="nav-link" href="course-introduction.html">Course Introduction</a></li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit1-menu" popovertarget="unit1-menu">
+                <span>Unit 1</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit1-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit1.html">Unit 1 Overview</a></li>
+                <li><a href="unit1-chapter1.html">Chapter 1: Matrices</a></li>
+                <li><a href="unit1-chapter2.html">Chapter 2: System of Linear Equations</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit2-menu" popovertarget="unit2-menu">
+                <span>Unit 2</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit2-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit2.html">Unit 2 Overview</a></li>
+                <li><a href="unit2-chapter3.html">Chapter 3: Vector Spaces</a></li>
+                <li><a href="unit2-chapter4.html">Chapter 4: Graph Theory</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-current="page" aria-expanded="false" aria-controls="unit3-menu" popovertarget="unit3-menu">
+                <span>Unit 3</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit3-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit3.html">Unit 3 Overview</a></li>
+                <li><a href="unit3-chapter5.html" aria-current="page">Chapter 5: Trees &amp; Optimization</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="lab-assessment.html">Lab Assessment</a></li>
+          </ul>
+          <button class="icon-btn search-open-btn" type="button" aria-label="Search portfolio">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.65" y1="16.65" x2="21" y2="21"></line></svg>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-banner hero-banner--light" aria-labelledby="page-hero-title">
+      <img class="hero-bg" src="assets/images/banner-light.jpg" alt="" width="1600" height="900" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 id="page-hero-title" class="hero-title hero-underline">CHAPTER : 5</h1>
+        <p class="hero-subtitle hero-title--montserrat" style="font-size: clamp(1.2rem, 2.8vw, 2.05rem); margin-block-start: 10px;">Trees, Optimization &amp; Matching (10 Hours &bull; Unit 3)</p>
+      </div>
+    </section>
+
+    <section class="page-section" aria-labelledby="trees-props">
+      <div class="section-container content-flow">
+        <h2 id="trees-props" class="h-section h-section--ink">1. Trees, Rooted Trees &amp; m-ary Trees</h2>
+        <p>A <strong>Tree</strong> is a connected undirected graph with <strong>no cycles</strong>. Real-world computer science examples include file system directory hierarchies, decision trees, syntax parse trees, family trees, and network routing backbones.</p>
+
+        <div class="callout callout--formula">
+          <div class="callout-label">Fundamental Tree &amp; m-ary Tree Formulas</div>
+          <ul class="square-list">
+            <li>A tree with <em>n</em> vertices has exactly <strong><span class="math-expr">E = n &minus; 1</span></strong> edges.</li>
+            <li>Between any two vertices in a tree there exists a <strong>unique simple path</strong>.</li>
+            <li>Every tree with <span class="math-expr">n &ge; 2</span> vertices has <strong>at least 2 leaves</strong> (vertices of degree 1).</li>
+            <li>Removing any edge disconnects the tree; adding any edge creates a unique cycle.</li>
+            <li><strong>Full m-ary Tree (<span class="math-expr">i</span> internal vertices):</strong> total vertices <span class="math-expr">n = mi + 1</span>, leaves <span class="math-expr">l = (m &minus; 1)i + 1</span>.</li>
+            <li><strong>Full Binary Tree (<span class="math-expr">m = 2</span>):</strong> <span class="math-expr">n = 2i + 1</span> vertices and <span class="math-expr">l = i + 1</span> leaves.</li>
+          </ul>
+        </div>
+
+        <figure class="diagram-figure">
+          <button class="diagram-trigger" type="button" aria-label="Enlarge Rooted Binary Tree Diagram">
+            <img src="assets/images/diagram-rooted-tree.svg" alt="Rooted binary tree with root A, internal nodes B and C, leaves D, E, and F, showing E = V - 1" width="720" height="340">
+          </button>
+          <figcaption class="diagram-caption">Figure 5.1: Rooted binary tree anatomy — root, internal vertices, leaves, levels, and E = V − 1. (Click to zoom)</figcaption>
+        </figure>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 1</span> Binary Search Tree (BST) Construction (Review Q12)</div>
+          <p><strong>Problem:</strong> Build a Binary Search Tree for the words <code>banana, peach, apple, pear, coconut, mango, papaya</code> using alphabetical order.</p>
+          <p><strong>Insertion Steps:</strong></p>
+          <ul class="square-list">
+            <li><code>banana</code> becomes the <strong>Root</strong>.</li>
+            <li><code>peach &gt; banana</code> &rarr; right of <code>banana</code>; &nbsp;<code>apple &lt; banana</code> &rarr; left of <code>banana</code>.</li>
+            <li><code>pear &gt; banana, &gt; peach</code> &rarr; right of <code>peach</code>; &nbsp;<code>coconut &gt; banana, &lt; peach</code> &rarr; left of <code>peach</code>.</li>
+            <li><code>mango &gt; coconut</code> (under left of <code>peach</code>) &rarr; right of <code>coconut</code>; &nbsp;<code>papaya &gt; mango</code> &rarr; right of <code>mango</code>.</li>
+          </ul>
+          <p><strong>Inorder Traversal (Sorted Check):</strong> <code>apple &rarr; banana &rarr; coconut &rarr; mango &rarr; papaya &rarr; peach &rarr; pear</code>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="traversals-mst" class="page-section page-section--tinted" aria-labelledby="traversals-heading">
+      <div class="section-container content-flow">
+        <h2 id="traversals-heading" class="h-section h-section--ink">2. Tree Traversals &amp; Huffman Prefix Codes</h2>
+        <ul class="square-list">
+          <li><strong>Preorder (Root &rarr; Left &rarr; Right):</strong> Visit root first, then traverse left subtree, then right subtree.</li>
+          <li><strong>Inorder (Left &rarr; Root &rarr; Right):</strong> Traverse left subtree, visit root, then right subtree (yields sorted order on a BST).</li>
+          <li><strong>Postorder (Left &rarr; Right &rarr; Root):</strong> Traverse left subtree, right subtree, and finally root.</li>
+          <li><strong>Prefix Codes (Huffman Coding):</strong> No codeword is a prefix of another codeword, enabling unambiguous decoding from left to right. Left branches are labeled <code>0</code> and right branches <code>1</code>; Huffman coding repeatedly merges the two smallest frequencies so frequent symbols get shorter bit codes.</li>
+        </ul>
+
+        <figure class="diagram-figure">
+          <button class="diagram-trigger" type="button" aria-label="Enlarge Tree Traversals Diagram">
+            <img src="assets/images/diagram-tree-traversals.svg" alt="Dark slate diagram of binary tree traversals showing Preorder, Inorder, and Postorder sequences" width="760" height="330">
+          </button>
+          <figcaption class="diagram-caption">Figure 5.2: Preorder, Inorder, and Postorder traversal orders on a 7-node binary tree. (Click to zoom)</figcaption>
+        </figure>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 2</span> Huffman Coding &amp; Prefix Decoding</div>
+          <p><strong>Problem:</strong> Construct optimal Huffman codes for symbols with frequencies <code>A:45, B:13, C:12, D:16, E:9, F:5</code> (total 100 symbols).</p>
+          <p><strong>Merge Steps:</strong> <span class="math-expr">F(5) + E(9) = 14</span>; &nbsp;<span class="math-expr">C(12) + B(13) = 25</span>; &nbsp;<span class="math-expr">14 + D(16) = 30</span>; &nbsp;<span class="math-expr">25 + 30 = 55</span>; &nbsp;<span class="math-expr">A(45) + 55 = 100</span>.</p>
+          <p><strong>Resulting Codes:</strong> <code>A = 0</code>, <code>C = 100</code>, <code>B = 101</code>, <code>D = 111</code>, <code>F = 1100</code>, <code>E = 1101</code>.</p>
+          <p><strong>Total Weighted Bits:</strong> <span class="math-expr">45(1) + 12(3) + 13(3) + 16(3) + 5(4) + 9(4) = <strong>224 bits</strong></span> (saving 76 bits vs fixed 3-bit 300-bit encoding).</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="page-section" aria-labelledby="mst-heading">
+      <div class="section-container content-flow">
+        <h2 id="mst-heading" class="h-section h-section--ink">3. Spanning Trees, MST (Kruskal &amp; Prim), Dijkstra &amp; Matching</h2>
+        <ul class="square-list">
+          <li><strong>Spanning Tree:</strong> A subgraph of connected graph <em>G</em> that is a tree containing all vertices of <em>G</em> (always has <span class="math-expr">n &minus; 1</span> edges). By <strong>Cayley's Formula</strong>, <span class="math-expr">K<sub>n</sub></span> has <span class="math-expr">n<sup>n&minus;2</sup></span> spanning trees (<span class="math-expr">K<sub>5</sub></span> has 125).</li>
+          <li><strong>Kruskal's Algorithm (MST):</strong> Sort all edges in ascending order of weight and add edges one by one that do not form a cycle until <span class="math-expr">n &minus; 1</span> edges are chosen.</li>
+          <li><strong>Prim's Algorithm (MST):</strong> Start at any vertex; repeatedly add the minimum-weight edge connecting the growing tree to an unvisited vertex until all <em>n</em> vertices are spanned.</li>
+          <li><strong>Dijkstra's Algorithm (Shortest Path):</strong> Assign distance 0 to source and &infin; to others; repeatedly pick the unvisited vertex with smallest tentative distance and relax all its outgoing edges (non-negative weights).</li>
+          <li><strong>Matching:</strong> A set of edges with no shared endpoints; maximum matching optimizes resource and network task assignments.</li>
+        </ul>
+
+        <figure class="diagram-figure">
+          <button class="diagram-trigger" type="button" aria-label="Enlarge Spanning Tree Comparison Diagram">
+            <img src="assets/images/diagram-spanning-tree.svg" alt="Original connected graph G with cycles beside its cycle-free 4-edge spanning tree T" width="760" height="310">
+          </button>
+          <figcaption class="diagram-caption">Figure 5.3: Removing cycle-closing edges produces a spanning tree with all 5 vertices and n − 1 = 4 edges. (Click to zoom)</figcaption>
+        </figure>
+
+        <figure class="diagram-figure diagram-figure--wide">
+          <button class="diagram-trigger" type="button" aria-label="Enlarge Kruskal and Prim Minimum Spanning Tree Diagram">
+            <img src="assets/images/diagram-kruskal-mst.svg" alt="Weighted graph AB=4, AC=2, BC=1, BD=5, CD=8, CE=10, DE=3 and its Minimum Spanning Tree of total weight 11" width="780" height="340">
+          </button>
+          <figcaption class="diagram-caption">Figure 5.4: Kruskal's &amp; Prim's Minimum Spanning Tree selection on the weighted 5-vertex network (Total Weight = 11). (Click to zoom)</figcaption>
+        </figure>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 3</span> Minimum Spanning Tree by Kruskal &amp; Prim</div>
+          <p><strong>Weighted Graph Edges:</strong> <code>AB = 4, AC = 2, BC = 1, BD = 5, CD = 8, CE = 10, DE = 3</code>.</p>
+          <p><strong>Kruskal's Steps:</strong> Sort weights &rarr; <code>BC(1), AC(2), DE(3), AB(4), BD(5), CD(8), CE(10)</code>. Add <code>BC(1)</code>, <code>AC(2)</code>, <code>DE(3)</code>. Skip <code>AB(4)</code> because A and B are already connected via C (would form cycle). Add <code>BD(5)</code>.</p>
+          <p><strong>Prim's Steps (starting at A):</strong> Pick cheapest from A &rarr; <code>AC(2)</code>; then from {A, C} &rarr; <code>BC(1)</code>; then from {A, B, C} &rarr; <code>BD(5)</code>; finally <code>DE(3)</code>.</p>
+          <p><strong>MST Edges &amp; Total Weight:</strong> <code>{BC, AC, DE, BD}</code>, &nbsp;<strong>Total Weight = 1 + 2 + 3 + 5 = 11</strong>.</p>
+        </article>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 4</span> Dijkstra's Shortest Path from A</div>
+          <p>Using the same weighted graph above, find the shortest distance from <strong>A</strong> to all vertices:</p>
+          <ul class="square-list">
+            <li>Start at <code>A = 0</code>. Update neighbors: <code>C = 2</code>, <code>B = 4</code>.</li>
+            <li>Visit closest unvisited <code>C(2)</code>: relax <code>B = min(4, 2 + 1) = 3</code>, <code>D = 2 + 8 = 10</code>, <code>E = 2 + 10 = 12</code>.</li>
+            <li>Visit <code>B(3)</code>: relax <code>D = min(10, 3 + 5) = 8</code>.</li>
+            <li>Visit <code>D(8)</code>: relax <code>E = min(12, 8 + 3) = 11</code>.</li>
+          </ul>
+          <p><strong>Shortest Distances:</strong> <code>A: 0, C: 2, B: 3, D: 8, E: 11</code> &bull; <strong>Shortest Path to E:</strong> <code>A &rarr; C &rarr; B &rarr; D &rarr; E</code>.</p>
+        </article>
+
+        <div class="pager-row">
+          <a class="btn-outline" href="unit3.html">&larr; Previous: Unit 3 Overview</a>
+          <a class="btn-outline" href="lab-assessment.html">Next: Lab Assessment &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-container">
+      <h2 class="footer-heading">Linear Algebra Course Portfolio &bull; Tanaz Sanadi</h2>
+      <p class="footer-sub">Department of Computer Applications, KLE Technological University, Gokul Campus, Hubballi &bull; Course Code: 25EBCB201 / 25ECIB201</p>
+    </div>
+  </footer>
+
+  <dialog id="search-dialog" class="modal-dialog" closedby="any" aria-labelledby="search-dialog-title">
+    <div class="dialog-head">
+      <h2 id="search-dialog-title" class="dialog-title">Search Linear Algebra Portfolio</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <label class="visually-hidden" for="portfolio-search-input">Search chapters, theorems, or Python lab topics</label>
+      <input id="portfolio-search-input" class="search-input" type="search" placeholder="Search e.g. Rank, Gauss-Seidel, Basis, Euler, Kruskal, Lab...">
+      <ul id="portfolio-search-results" class="search-results"></ul>
+    </div>
+  </dialog>
+
+  <dialog id="lightbox-dialog" class="modal-dialog modal-dialog--wide" closedby="any" aria-labelledby="lightbox-caption">
+    <div class="dialog-head">
+      <h2 id="lightbox-caption" class="dialog-title">Diagram Preview</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
+    </div>
+  </dialog>
+</body>
+</html>

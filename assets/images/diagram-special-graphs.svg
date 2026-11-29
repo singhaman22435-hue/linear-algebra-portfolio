@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" role="img" aria-labelledby="sg-title sg-desc">
+  <title id="sg-title">Special Graphs in Graph Theory</title>
+  <desc id="sg-desc">Four standard graphs side by side: Complete graph K4, Cycle C5, Wheel W4, and Complete Bipartite graph K2,3.</desc>
+  <rect width="800" height="320" rx="8" fill="#fafbfd" stroke="#d8dde6" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#212121">Special Graphs Reference</text>
+
+  <!-- Card 1: K4 -->
+  <rect x="24" y="52" width="176" height="244" rx="8" fill="#ffffff" stroke="#d8dde6"/>
+  <text x="112" y="76" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#60637a" text-anchor="middle">Complete K₄</text>
+  <text x="112" y="94" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#5f6368" text-anchor="middle">4 vertices, 6 edges</text>
+  <g stroke="#6f7498" stroke-width="2">
+    <line x1="72" y1="130" x2="152" y2="130"/>
+    <line x1="152" y1="130" x2="152" y2="210"/>
+    <line x1="152" y1="210" x2="72" y2="210"/>
+    <line x1="72" y1="210" x2="72" y2="130"/>
+    <line x1="72" y1="130" x2="152" y2="210"/>
+    <line x1="152" y1="130" x2="72" y2="210"/>
+  </g>
+  <g fill="#50567d" stroke="#ffffff" stroke-width="2">
+    <circle cx="72" cy="130" r="8"/><circle cx="152" cy="130" r="8"/>
+    <circle cx="152" cy="210" r="8"/><circle cx="72" cy="210" r="8"/>
+  </g>
+  <text x="112" y="276" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#212121" text-anchor="middle">deg(v) = 3, χ(K₄) = 4</text>
+
+  <!-- Card 2: C5 -->
+  <rect x="216" y="52" width="176" height="244" rx="8" fill="#ffffff" stroke="#d8dde6"/>
+  <text x="304" y="76" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#60637a" text-anchor="middle">Cycle C₅</text>
+  <text x="304" y="94" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#5f6368" text-anchor="middle">5 vertices, 5 edges</text>
+  <g stroke="#1a7a70" stroke-width="2.2" fill="none">
+    <polygon points="304,122 350,155 332,210 276,210 258,155"/>
+  </g>
+  <g fill="#1a7a70" stroke="#ffffff" stroke-width="2">
+    <circle cx="304" cy="122" r="8"/><circle cx="350" cy="155" r="8"/>
+    <circle cx="332" cy="210" r="8"/><circle cx="276" cy="210" r="8"/>
+    <circle cx="258" cy="155" r="8"/>
+  </g>
+  <text x="304" y="276" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#212121" text-anchor="middle">2-regular, χ(C₅) = 3</text>
+
+  <!-- Card 3: W4 -->
+  <rect x="408" y="52" width="176" height="244" rx="8" fill="#ffffff" stroke="#d8dde6"/>
+  <text x="496" y="76" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#60637a" text-anchor="middle">Wheel W₄</text>
+  <text x="496" y="94" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#5f6368" text-anchor="middle">5 vertices, 8 edges</text>
+  <g stroke="#c46d1f" stroke-width="2">
+    <line x1="454" y1="128" x2="538" y2="128"/>
+    <line x1="538" y1="128" x2="538" y2="212"/>
+    <line x1="538" y1="212" x2="454" y2="212"/>
+    <line x1="454" y1="212" x2="454" y2="128"/>
+    <line x1="496" y1="170" x2="454" y2="128"/>
+    <line x1="496" y1="170" x2="538" y2="128"/>
+    <line x1="496" y1="170" x2="538" y2="212"/>
+    <line x1="496" y1="170" x2="454" y2="212"/>
+  </g>
+  <g fill="#c46d1f" stroke="#ffffff" stroke-width="2">
+    <circle cx="454" cy="128" r="8"/><circle cx="538" cy="128" r="8"/>
+    <circle cx="538" cy="212" r="8"/><circle cx="454" cy="212" r="8"/>
+    <circle cx="496" cy="170" r="9"/>
+  </g>
+  <text x="496" y="276" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#212121" text-anchor="middle">C₄ + hub, χ(W₄) = 3</text>
+
+  <!-- Card 4: K2,3 -->
+  <rect x="600" y="52" width="176" height="244" rx="8" fill="#ffffff" stroke="#d8dde6"/>
+  <text x="688" y="76" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#60637a" text-anchor="middle">Bipartite K₂,₃</text>
+  <text x="688" y="94" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#5f6368" text-anchor="middle">5 vertices, 6 edges</text>
+  <g stroke="#6f7498" stroke-width="1.8">
+    <line x1="658" y1="138" x2="644" y2="214"/>
+    <line x1="658" y1="138" x2="688" y2="214"/>
+    <line x1="658" y1="138" x2="732" y2="214"/>
+    <line x1="718" y1="138" x2="644" y2="214"/>
+    <line x1="718" y1="138" x2="688" y2="214"/>
+    <line x1="718" y1="138" x2="732" y2="214"/>
+  </g>
+  <g fill="#50567d" stroke="#ffffff" stroke-width="2">
+    <circle cx="658" cy="138" r="9"/><circle cx="718" cy="138" r="9"/>
+  </g>
+  <g fill="#1a7a70" stroke="#ffffff" stroke-width="2">
+    <circle cx="644" cy="214" r="9"/><circle cx="688" cy="214" r="9"/><circle cx="732" cy="214" r="9"/>
+  </g>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="658" y="142">a</text><text x="718" y="142">b</text>
+    <text x="644" y="218">1</text><text x="688" y="218">2</text><text x="732" y="218">3</text>
+  </g>
+  <text x="688" y="276" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#212121" text-anchor="middle">2-colourable, χ = 2</text>
+</svg>

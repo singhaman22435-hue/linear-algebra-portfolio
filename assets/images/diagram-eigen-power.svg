@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" role="img" aria-labelledby="eig-title eig-desc">
+  <title id="eig-title">Eigenvectors and Consistency Rank Criterion</title>
+  <desc id="eig-desc">Geometric diagram showing how matrix A scales an eigenvector v without rotating its direction (Av = lambda v) alongside the rank consistency decision chart.</desc>
+  <rect width="760" height="280" rx="8" fill="#fafbfd" stroke="#d8dde6" stroke-width="1.5"/>
+
+  <!-- Left: Eigenvalue Scaling Geometric Intuition -->
+  <rect x="20" y="20" width="350" height="240" rx="8" fill="#ffffff" stroke="#d8dde6"/>
+  <text x="195" y="46" font-family="Roboto, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#60637a" text-anchor="middle">Eigenvector Direction Preserved: Av = λv</text>
+  <defs>
+    <marker id="e-arr1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1a7a70"/></marker>
+    <marker id="e-arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#50567d"/></marker>
+    <marker id="e-arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#c46d1f"/></marker>
+  </defs>
+  <!-- Grid & axes -->
+  <line x1="65" y1="220" x2="330" y2="220" stroke="#9aa0a6" stroke-width="1.5"/>
+  <line x1="85" y1="235" x2="85" y2="75" stroke="#9aa0a6" stroke-width="1.5"/>
+  <!-- Eigenvector line -->
+  <line x1="85" y1="220" x2="300" y2="95" stroke="#858cb8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Scaled Av -->
+  <line x1="85" y1="220" x2="275" y2="110" stroke="#50567d" stroke-width="3.2" marker-end="url(#e-arr2)"/>
+  <!-- Original v -->
+  <line x1="85" y1="220" x2="152" y2="181" stroke="#1a7a70" stroke-width="3.5" marker-end="url(#e-arr1)"/>
+  <!-- Non-eigenvector rotated -->
+  <line x1="85" y1="220" x2="145" y2="118" stroke="#c46d1f" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#e-arr3)"/>
+  <text x="158" y="196" font-family="Open Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1a7a70">v = (1, 1)</text>
+  <text x="242" y="96" font-family="Open Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#50567d">Av = 3v (same line)</text>
+  <text x="150" y="114" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#c46d1f">Au (rotates off axis)</text>
+  <text x="195" y="246" font-family="Open Sans, Arial, sans-serif" font-size="11.5" fill="#5f6368" text-anchor="middle">A = [[2,1],[1,2]] scales (1,1) by dominant λ = 3</text>
+
+  <!-- Right: Consistency Decision Rules -->
+  <rect x="390" y="20" width="350" height="240" rx="8" fill="#ffffff" stroke="#d8dde6"/>
+  <text x="565" y="46" font-family="Roboto, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#60637a" text-anchor="middle">System AX = B: Rank Consistency Test</text>
+
+  <rect x="410" y="68" width="310" height="50" rx="6" fill="#e6f5f3" stroke="#b3ded8"/>
+  <text x="424" y="90" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#1a7a70">rank(A) = rank([A|B]) = n</text>
+  <text x="424" y="108" font-family="Open Sans, Arial, sans-serif" font-size="12" fill="#212121">Consistent → Unique Solution (n unknowns)</text>
+
+  <rect x="410" y="128" width="310" height="50" rx="6" fill="#eef1f6" stroke="#c5cbe0"/>
+  <text x="424" y="150" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#50567d">rank(A) = rank([A|B]) = r &lt; n</text>
+  <text x="424" y="168" font-family="Open Sans, Arial, sans-serif" font-size="12" fill="#212121">Consistent → Infinitely Many (n − r free vars)</text>
+
+  <rect x="410" y="188" width="310" height="50" rx="6" fill="#fdf2ea" stroke="#eccbb0"/>
+  <text x="424" y="210" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#c46d1f">rank(A) ≠ rank([A|B])</text>
+  <text x="424" y="228" font-family="Open Sans, Arial, sans-serif" font-size="12" fill="#212121">Inconsistent → No Solution exists</text>
+</svg>

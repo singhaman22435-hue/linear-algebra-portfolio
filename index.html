@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TANAZ SANADI — Linear Algebra Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Caveat:wght@600;700&family=Lobster&family=Lora:wght@500;700&family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&family=Pacifico&family=Playfair+Display:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sticky-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header" data-banner-tone="dark">
+    <div class="header-bar">
+      <div class="header-inner">
+        <div class="brand-group">
+          <a class="site-logo" href="index.html">TANAZ SANADI</a>
+        </div>
+
+        <nav class="site-nav" aria-label="Primary">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <span>Menu</span>
+          </button>
+
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Self Introduction</a></li>
+            <li class="nav-item"><a class="nav-link" href="course-introduction.html">Course Introduction</a></li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit1-menu" popovertarget="unit1-menu">
+                <span>Unit 1</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit1-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit1.html">Unit 1 Overview</a></li>
+                <li><a href="unit1-chapter1.html">Chapter 1: Matrices</a></li>
+                <li><a href="unit1-chapter2.html">Chapter 2: System of Linear Equations</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit2-menu" popovertarget="unit2-menu">
+                <span>Unit 2</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit2-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit2.html">Unit 2 Overview</a></li>
+                <li><a href="unit2-chapter3.html">Chapter 3: Vector Spaces</a></li>
+                <li><a href="unit2-chapter4.html">Chapter 4: Graph Theory</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit3-menu" popovertarget="unit3-menu">
+                <span>Unit 3</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit3-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit3.html">Unit 3 Overview</a></li>
+                <li><a href="unit3-chapter5.html">Chapter 5: Trees &amp; Optimization</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="lab-assessment.html">Lab Assessment</a></li>
+          </ul>
+
+          <button class="icon-btn search-open-btn" type="button" aria-label="Search portfolio">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="16.65" y1="16.65" x2="21" y2="21"></line>
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-banner" aria-labelledby="page-hero-title">
+      <img class="hero-bg" src="assets/images/banner-home.jpg" alt="" width="1600" height="900" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 id="page-hero-title" class="hero-title hero-title--pacifico">INTRODUCTION</h1>
+        <p class="hero-subtitle">Linear Algebra Course Portfolio &bull; 25EBCB201 / 25ECIB201</p>
+      </div>
+    </section>
+
+    <!-- Tinted Aristotle Section (.qeLZfd) matching reference Home "About Me" section -->
+    <section class="page-section page-section--tinted" aria-labelledby="about-me-heading">
+      <div class="section-container">
+        <h2 id="about-me-heading" class="h-section h-section--center">About Me — Self Introduction</h2>
+        <div class="serif-lead" style="margin-block-start: 22px;">
+          <p>Good morning, everyone.</p>
+          <p>My name is <strong>Tanaz Sanadi</strong>, and I am currently pursuing my Bachelor of Computer Applications (BCA), 2nd year.</p>
+          <p>I am a person who is eager to learn new things, improve my skills, and take on new challenges. I am interested in technology and programming, and I am continuously working on improving my technical knowledge and practical skills.</p>
+          <p>My strengths are that I am hardworking, adaptable, and willing to learn from my mistakes. I believe that consistency and dedication are important for achieving success.</p>
+          <p>My goal is to improve my knowledge, gain practical experience, and build a successful career in the IT field.</p>
+          <p>Thank you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Submission Metadata & Quick Portfolio Directory -->
+    <section class="page-section" aria-labelledby="portfolio-info-heading">
+      <div class="section-container content-flow">
+        <h2 id="portfolio-info-heading" class="h-section">Academic Portfolio Details</h2>
+        <div class="meta-grid">
+          <div class="meta-item">
+            <div class="meta-label">Course Title &amp; Code</div>
+            <div class="meta-value">Linear Algebra (25EBCB201 / 25ECIB201)</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Program &amp; Semester</div>
+            <div class="meta-value">BCA &bull; Semester III (2026–27)</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Submitted By</div>
+            <div class="meta-value">Tanaz Sanadi (Class: BCA)</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Submitted To</div>
+            <div class="meta-value">Dr. Y. M. Umathar (Checked by: Dr. Mahantesh Sajjan)</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Department</div>
+            <div class="meta-value">Department of Computer Applications</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Institution</div>
+            <div class="meta-value">KLE Technological University, Gokul Campus, Hubballi</div>
+          </div>
+        </div>
+
+        <h2 class="h-sub" style="margin-block-start: 30px;">Explore the Portfolio</h2>
+        <div class="card-grid">
+          <article class="card">
+            <span class="card-tag">Page 2</span>
+            <h3 class="card-title">Course Introduction</h3>
+            <p>Introduction to Linear Algebra, importance in CS/AI, portfolio objectives, CO1–CO5 outcomes, and evaluation scheme.</p>
+            <a class="card-link" href="course-introduction.html">Open Course Introduction &rarr;</a>
+          </article>
+          <article class="card">
+            <span class="card-tag">Unit 1 &bull; Pages 3–4</span>
+            <h3 class="card-title">Matrices &amp; Linear Systems</h3>
+            <p>Chapter 1 (Matrices, REF/RREF, Rank, Inverse) &amp; Chapter 2 (Gauss, Gauss-Jordan, Gauss-Seidel, Eigenvalues, Power Method).</p>
+            <a class="card-link" href="unit1.html">Explore Unit 1 &rarr;</a>
+          </article>
+          <article class="card">
+            <span class="card-tag">Unit 2 &bull; Pages 5–6</span>
+            <h3 class="card-title">Vector Spaces &amp; Graph Theory</h3>
+            <p>Chapter 3 (Subspaces, Span, Independence, Basis, Dimension) &amp; Chapter 4 (Handshaking, Isomorphism, Euler/Hamilton, Coloring).</p>
+            <a class="card-link" href="unit2.html">Explore Unit 2 &rarr;</a>
+          </article>
+          <article class="card">
+            <span class="card-tag">Unit 3 &bull; Page 7</span>
+            <h3 class="card-title">Trees &amp; Optimization</h3>
+            <p>Chapter 5 covering rooted &amp; m-ary trees, BSTs, tree traversals, Huffman codes, spanning trees, Kruskal, Prim &amp; Dijkstra.</p>
+            <a class="card-link" href="unit3.html">Explore Unit 3 &rarr;</a>
+          </article>
+          <article class="card">
+            <span class="card-tag">Page 8</span>
+            <h3 class="card-title">Lab Assessment</h3>
+            <p>Python Lab programs (NumPy, SymPy, NetworkX), submitted program screenshots, verified outputs, and quick formula sheet.</p>
+            <a class="card-link" href="lab-assessment.html">Open Lab Assessment &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-container">
+      <h2 class="footer-heading">Linear Algebra Course Portfolio &bull; Tanaz Sanadi</h2>
+      <p class="footer-sub">Department of Computer Applications, KLE Technological University, Gokul Campus, Hubballi &bull; Course Code: 25EBCB201 / 25ECIB201</p>
+    </div>
+  </footer>
+
+  <dialog id="search-dialog" class="modal-dialog" closedby="any" aria-labelledby="search-dialog-title">
+    <div class="dialog-head">
+      <h2 id="search-dialog-title" class="dialog-title">Search Linear Algebra Portfolio</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <label class="visually-hidden" for="portfolio-search-input">Search chapters, theorems, or Python lab topics</label>
+      <input id="portfolio-search-input" class="search-input" type="search" placeholder="Search e.g. Rank, Gauss-Seidel, Basis, Euler, Kruskal, Lab...">
+      <ul id="portfolio-search-results" class="search-results"></ul>
+    </div>
+  </dialog>
+
+  <dialog id="lightbox-dialog" class="modal-dialog modal-dialog--wide" closedby="any" aria-labelledby="lightbox-caption">
+    <div class="dialog-head">
+      <h2 id="lightbox-caption" class="dialog-title">Diagram Preview</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TANAZ SANADI — Chapter 4: Graph Theory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Caveat:wght@600;700&family=Lobster&family=Lora:wght@500;700&family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&family=Pacifico&family=Playfair+Display:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sticky-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header" data-banner-tone="dark">
+    <div class="header-bar">
+      <div class="header-inner">
+        <div class="brand-group"><a class="site-logo" href="index.html">TANAZ SANADI</a></div>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            <span>Menu</span>
+          </button>
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Self Introduction</a></li>
+            <li class="nav-item"><a class="nav-link" href="course-introduction.html">Course Introduction</a></li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit1-menu" popovertarget="unit1-menu">
+                <span>Unit 1</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit1-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit1.html">Unit 1 Overview</a></li>
+                <li><a href="unit1-chapter1.html">Chapter 1: Matrices</a></li>
+                <li><a href="unit1-chapter2.html">Chapter 2: System of Linear Equations</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-current="page" aria-expanded="false" aria-controls="unit2-menu" popovertarget="unit2-menu">
+                <span>Unit 2</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit2-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit2.html">Unit 2 Overview</a></li>
+                <li><a href="unit2-chapter3.html">Chapter 3: Vector Spaces</a></li>
+                <li><a href="unit2-chapter4.html" aria-current="page">Chapter 4: Graph Theory</a></li>
+              </ul>
+            </li>
+            <li class="nav-item nav-dropdown">
+              <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls="unit3-menu" popovertarget="unit3-menu">
+                <span>Unit 3</span>
+                <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul id="unit3-menu" class="dropdown-list">
+                <li><a class="dropdown-overview" href="unit3.html">Unit 3 Overview</a></li>
+                <li><a href="unit3-chapter5.html">Chapter 5: Trees &amp; Optimization</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="lab-assessment.html">Lab Assessment</a></li>
+          </ul>
+          <button class="icon-btn search-open-btn" type="button" aria-label="Search portfolio">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.65" y1="16.65" x2="21" y2="21"></line></svg>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-banner" aria-labelledby="page-hero-title">
+      <img class="hero-bg" src="assets/images/banner-indigo.jpg" alt="" width="1600" height="900" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 id="page-hero-title" class="hero-title hero-title--montserrat hero-underline">CHAPTER : 4</h1>
+        <p class="hero-subtitle">Graph Theory (10 Hours &bull; Unit 2)</p>
+      </div>
+    </section>
+
+    <section class="page-section" aria-labelledby="graph-basics">
+      <div class="section-container content-flow">
+        <h2 id="graph-basics" class="h-section h-section--ink">1. Graph Definitions &amp; Handshaking Theorem</h2>
+        <p>A <strong>Graph <span class="math-expr">G = (V, E)</span></strong> consists of a non-empty set of vertices (nodes) <em>V</em> and a set of edges <em>E</em> connecting pairs of vertices.</p>
+        <ul class="square-list">
+          <li><strong>Simple Graph:</strong> No self-loops and no parallel/multiple edges.</li>
+          <li><strong>Multigraph &amp; Pseudograph:</strong> Multigraph allows multiple edges; pseudograph allows both loops and multiple edges.</li>
+          <li><strong>Directed Graph (Digraph):</strong> Every edge has a direction (ordered pair <span class="math-expr">(u, v)</span>).</li>
+          <li><strong>Degree of a Vertex deg(v):</strong> Number of edges incident to vertex <em>v</em> (a self-loop contributes 2 to the degree).</li>
+        </ul>
+
+        <div class="callout callout--formula">
+          <div class="callout-label">Handshaking Theorem &amp; Corollary</div>
+          <p><strong>Handshaking Theorem:</strong> In any undirected graph, <span class="math-expr">&Sigma;<sub>v &isin; V</sub> deg(v) = 2|E|</span>.</p>
+          <p><strong>Corollary (Odd-Degree Vertices):</strong> An undirected graph always has an <strong>even number</strong> of vertices of odd degree (since the total sum <span class="math-expr">2|E|</span> is even and even-degree vertices contribute an even sum, the odd-degree vertices must also sum to an even number).</p>
+          <p><strong>Directed Graphs:</strong> <span class="math-expr">&Sigma; deg<sup>&minus;</sup>(v) = &Sigma; deg<sup>+</sup>(v) = |E|</span>.</p>
+        </div>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 1</span> Handshaking Theorem &amp; Regular Graph (Review Q2 &amp; Q9)</div>
+          <p><strong>(a)</strong> How many edges are in a graph with 10 vertices, each of degree 6? <span class="math-expr">2|E| = 10 &times; 6 = 60 &rArr; <strong>|E| = 30 edges</strong></span>.</p>
+          <p><strong>(b)</strong> How many vertices does a 4-regular graph with 10 edges have? <span class="math-expr">(n &times; 4)/2 = 10 &rArr; <strong>n = 5 vertices</strong></span> (this is the complete graph <span class="math-expr">K<sub>5</sub></span>).</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="page-section page-section--tinted" aria-labelledby="special-graphs-heading">
+      <div class="section-container content-flow">
+        <h2 id="special-graphs-heading" class="h-section h-section--ink">2. Special Graphs, Subgraphs &amp; Matrix Representation</h2>
+        <div tabindex="0" role="region" aria-labelledby="special-graphs-caption" class="table-wrapper">
+          <table class="data-table data-table--stack">
+            <caption id="special-graphs-caption" class="visually-hidden">Special Graph Families</caption>
+            <thead>
+              <tr>
+                <th scope="col">Graph</th>
+                <th scope="col">Description</th>
+                <th scope="col">Vertices</th>
+                <th scope="col">Edges</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Complete K<sub>n</sub></th><td data-label="Description">Every pair of distinct vertices is joined by an edge</td><td data-label="Vertices">n</td><td data-label="Edges">n(n &minus; 1) / 2</td></tr>
+              <tr><th scope="row">Cycle C<sub>n</sub> (n &ge; 3)</th><td data-label="Description">Single closed cycle of n vertices</td><td data-label="Vertices">n</td><td data-label="Edges">n</td></tr>
+              <tr><th scope="row">Wheel W<sub>n</sub></th><td data-label="Description">Cycle C<sub>n</sub> plus one central hub joined to all n rim vertices</td><td data-label="Vertices">n + 1</td><td data-label="Edges">2n</td></tr>
+              <tr><th scope="row">Complete Bipartite K<sub>m,n</sub></th><td data-label="Description">Two disjoint sets (sizes m, n); every cross pair joined, none within</td><td data-label="Vertices">m + n</td><td data-label="Edges">mn</td></tr>
+              <tr><th scope="row">k-Regular Graph</th><td data-label="Description">Every vertex has degree k</td><td data-label="Vertices">n</td><td data-label="Edges">nk / 2</td></tr>
+              <tr><th scope="row">Complement G&#772;</th><td data-label="Description">Same vertices; edges present exactly where G has none</td><td data-label="Vertices">n</td><td data-label="Edges">n(n &minus; 1)/2 &minus; |E(G)|</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure class="diagram-figure diagram-figure--wide">
+          <button class="diagram-trigger" type="button" aria-label="Enlarge Special Graphs Reference Diagram">
+            <img src="assets/images/diagram-special-graphs.svg" alt="Diagrams of Complete graph K4, Cycle C5, Wheel W4, and Complete Bipartite graph K2,3" width="800" height="320">
+          </button>
+          <figcaption class="diagram-caption">Figure 4.1: Standard graph families (K₄, C₅, W₄, and K₂,₃) with vertex, edge, and chromatic numbers. (Click to zoom)</figcaption>
+        </figure>
+
+        <ul class="square-list">
+          <li><strong>Bipartite Graph Test:</strong> Vertices can be partitioned into 2 sets such that no edge joins two vertices in the same set &hArr; the graph is <strong>2-colourable</strong> &hArr; it contains <strong>no odd-length cycle</strong>.</li>
+          <li><strong>Subgraph &amp; Spanning Subgraph:</strong> <span class="math-expr">H = (W, F)</span> is a subgraph if <span class="math-expr">W &sube; V</span> and <span class="math-expr">F &sube; E</span>; it is a <strong>spanning subgraph</strong> when <span class="math-expr">W = V</span>. A <strong>component</strong> is a maximal connected subgraph.</li>
+          <li><strong>Adjacency Matrix A:</strong> <span class="math-expr">a<sub>ij</sub> = 1</span> (or number of edges) between <span class="math-expr">v<sub>i</sub></span> and <span class="math-expr">v<sub>j</sub></span>. <strong>Incidence Matrix:</strong> rows = vertices, columns = edges, entry 1 if vertex is an endpoint.</li>
+        </ul>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 2</span> Adjacency &amp; Incidence Matrix of K<sub>2,3</sub> (ISA-II / ESA Q1a)</div>
+          <p>For <span class="math-expr">K<sub>2,3</sub></span> with parts <span class="math-expr">{a, b}</span> and <span class="math-expr">{1, 2, 3}</span> (5 vertices, 6 edges <span class="math-expr">a1, a2, a3, b1, b2, b3</span>):</p>
+          <div class="math-row">
+            <span class="matrix-wrap"><strong>Adjacency A (a,b,1,2,3) =</strong>
+              <span class="matrix-box matrix-box--5">
+                <span>0</span><span>0</span><span>1</span><span>1</span><span>1</span>
+                <span>0</span><span>0</span><span>1</span><span>1</span><span>1</span>
+                <span>1</span><span>1</span><span>0</span><span>0</span><span>0</span>
+                <span>1</span><span>1</span><span>0</span><span>0</span><span>0</span>
+                <span>1</span><span>1</span><span>0</span><span>0</span><span>0</span>
+              </span>
+            </span>
+            <span class="matrix-wrap"><strong>Incidence M =</strong>
+              <span class="matrix-box matrix-box--6">
+                <span>1</span><span>1</span><span>1</span><span>0</span><span>0</span><span>0</span>
+                <span>0</span><span>0</span><span>0</span><span>1</span><span>1</span><span>1</span>
+                <span>1</span><span>0</span><span>0</span><span>1</span><span>0</span><span>0</span>
+                <span>0</span><span>1</span><span>0</span><span>0</span><span>1</span><span>0</span>
+                <span>0</span><span>0</span><span>1</span><span>0</span><span>0</span><span>1</span>
+              </span>
+            </span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="euler-planar-color" class="page-section" aria-labelledby="euler-heading">
+      <div class="section-container content-flow">
+        <h2 id="euler-heading" class="h-section h-section--ink">3. Isomorphism, Euler &amp; Hamilton Graphs, Planarity &amp; Colouring</h2>
+        <ul class="square-list">
+          <li><strong>Graph Isomorphism:</strong> <span class="math-expr">G<sub>1</sub> &cong; G<sub>2</sub></span> if there exists a bijection <span class="math-expr">f: V(G<sub>1</sub>) &rarr; V(G<sub>2</sub>)</span> preserving adjacency (<span class="math-expr">u, v</span> adjacent &hArr; <span class="math-expr">f(u), f(v)</span> adjacent). Quick invariants to check: vertex count, edge count, degree sequence, cycle lengths, and connectedness.</li>
+          <li><strong>Euler Circuit &amp; Trail:</strong> An <strong>Euler circuit</strong> traverses every <em>edge</em> once and returns to start (&hArr; connected and <strong>every vertex has even degree</strong>). An open <strong>Euler trail</strong> exists &hArr; connected with <strong>exactly 2 odd-degree vertices</strong>.</li>
+          <li><strong>Hamilton Path &amp; Cycle:</strong> Visits every <em>vertex</em> exactly once. Sufficient conditions: <strong>Dirac's Theorem</strong> (<span class="math-expr">n &ge; 3</span> and <span class="math-expr">deg(v) &ge; n/2</span> for all <em>v</em>); <strong>Ore's Theorem</strong> (<span class="math-expr">deg(u) + deg(v) &ge; n</span> for every non-adjacent pair).</li>
+        </ul>
+
+        <figure class="diagram-figure">
+          <button class="diagram-trigger" type="button" aria-label="Enlarge Euler vs Hamilton Graph Comparison Diagram">
+            <img src="assets/images/diagram-euler-hamilton.svg" alt="Side by side comparison of an Euler Graph (all even degrees) and a Hamilton Graph (closed cycle visiting all vertices)" width="760" height="330">
+          </button>
+          <figcaption class="diagram-caption">Figure 4.2: Euler Graph (traverses all edges) vs. Hamilton Graph (visits all vertices once). (Click to zoom)</figcaption>
+        </figure>
+
+        <div class="callout callout--formula">
+          <div class="callout-label">Planarity &amp; Graph Colouring Formulas</div>
+          <ul class="square-list">
+            <li><strong>Euler's Planar Formula:</strong> For a connected planar graph, <span class="math-expr">v &minus; e + r = 2</span> (where <em>r</em> includes the outer region).</li>
+            <li><strong>Planarity Bounds (<span class="math-expr">v &ge; 3</span>):</strong> <span class="math-expr">e &le; 3v &minus; 6</span> (and <span class="math-expr">e &le; 2v &minus; 4</span> if triangle-free).</li>
+            <li><strong>Kuratowski's Theorem:</strong> A graph is non-planar &hArr; it contains a subgraph homeomorphic to <span class="math-expr">K<sub>5</sub></span> or <span class="math-expr">K<sub>3,3</sub></span>.</li>
+            <li><strong>Chromatic Number &chi;(G):</strong> Minimum colours so adjacent vertices have different colours. <span class="math-expr">&chi;(K<sub>n</sub>) = n</span>; <span class="math-expr">&chi;(C<sub>n</sub>) = 2</span> (even n) or 3 (odd n); <span class="math-expr">&chi;(tree / bipartite) = 2</span>; <strong>Four-Colour Theorem:</strong> every planar graph has <span class="math-expr">&chi; &le; 4</span>.</li>
+            <li><strong>Chromatic Polynomial P(G, k):</strong> Tree: <span class="math-expr">k(k&minus;1)<sup>n&minus;1</sup></span>; <span class="math-expr">K<sub>n</sub></span>: <span class="math-expr">k(k&minus;1)&hellip;(k&minus;n+1)</span>; <span class="math-expr">C<sub>n</sub></span>: <span class="math-expr">(k&minus;1)<sup>n</sup> + (&minus;1)<sup>n</sup>(k&minus;1)</span>.</li>
+          </ul>
+        </div>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 3</span> Planar Regions &amp; Non-Planarity Check (Review Q18)</div>
+          <p><strong>Problem:</strong> A connected planar simple graph has 20 vertices, each of degree 3. Into how many regions does it split the plane?</p>
+          <p><strong>Solution:</strong> By the Handshaking Theorem, <span class="math-expr">2e = 20 &times; 3 = 60 &rArr; e = 30</span>. Using Euler's formula <span class="math-expr">v &minus; e + r = 2</span>:</p>
+          <p><span class="math-expr">r = 2 &minus; v + e = 2 &minus; 20 + 30 = <strong>12 regions</strong></span>.</p>
+          <p><em>Check on K₅:</em> <span class="math-expr">v = 5, e = 10</span>, but <span class="math-expr">3v &minus; 6 = 9</span>; since <span class="math-expr">10 &gt; 9</span>, <span class="math-expr">K<sub>5</sub></span> is non-planar.</p>
+        </article>
+
+        <article class="callout callout--example">
+          <div class="callout-label"><span class="portfolio-badge">Portfolio Example 4</span> Chromatic Polynomial &amp; Chromatic Number</div>
+          <ul class="square-list">
+            <li><strong>Triangle K<sub>3</sub>:</strong> <span class="math-expr">P(K<sub>3</sub>, k) = k(k &minus; 1)(k &minus; 2)</span>. At <span class="math-expr">k = 2</span>, <span class="math-expr">P = 0</span>; at <span class="math-expr">k = 3</span>, <span class="math-expr">P = 6</span> colourings &rArr; <strong>&chi;(K<sub>3</sub>) = 3</strong>.</li>
+            <li><strong>Cycle C<sub>4</sub>:</strong> <span class="math-expr">P(C<sub>4</sub>, k) = (k &minus; 1)<sup>4</sup> + (k &minus; 1)</span>. At <span class="math-expr">k = 2</span>, <span class="math-expr">P = 1 + 1 = 2</span> valid colourings &rArr; <strong>&chi;(C<sub>4</sub>) = 2</strong>; at <span class="math-expr">k = 3</span>, <span class="math-expr">P = 16 + 2 = 18</span> colourings.</li>
+          </ul>
+        </article>
+
+        <div class="pager-row">
+          <a class="btn-outline" href="unit2-chapter3.html">&larr; Previous: Chapter 3 — Vector Spaces</a>
+          <a class="btn-outline" href="unit3.html">Next: Unit 3 Overview &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-container">
+      <h2 class="footer-heading">Linear Algebra Course Portfolio &bull; Tanaz Sanadi</h2>
+      <p class="footer-sub">Department of Computer Applications, KLE Technological University, Gokul Campus, Hubballi &bull; Course Code: 25EBCB201 / 25ECIB201</p>
+    </div>
+  </footer>
+
+  <dialog id="search-dialog" class="modal-dialog" closedby="any" aria-labelledby="search-dialog-title">
+    <div class="dialog-head">
+      <h2 id="search-dialog-title" class="dialog-title">Search Linear Algebra Portfolio</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <label class="visually-hidden" for="portfolio-search-input">Search chapters, theorems, or Python lab topics</label>
+      <input id="portfolio-search-input" class="search-input" type="search" placeholder="Search e.g. Rank, Gauss-Seidel, Basis, Euler, Kruskal, Lab...">
+      <ul id="portfolio-search-results" class="search-results"></ul>
+    </div>
+  </dialog>
+
+  <dialog id="lightbox-dialog" class="modal-dialog modal-dialog--wide" closedby="any" aria-labelledby="lightbox-caption">
+    <div class="dialog-head">
+      <h2 id="lightbox-caption" class="dialog-title">Diagram Preview</h2>
+      <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
+    </div>
+    <div class="dialog-body">
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
+    </div>
+  </dialog>
+</body>
+</html>
